@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1797947748596",
+    "front": "scrimp",
+    "phonetic": "/skrɪmp/",
+    "partOfSpeech": "v.",
+    "translation": "節省，吝嗇",
+    "example": "They had to scrimp and save for years to buy their first home.",
+    "exampleTranslation": "為了買下他們的第一棟房子，他們不得不節衣縮食多年。",
+    "createdAt": 1797947748596
+  },
+  {
     "id": "card_1793885977992",
     "front": "Rubbed",
     "phonetic": "/rʌbd/",
