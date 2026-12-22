@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1797947989935",
+    "front": "Lipid",
+    "phonetic": "/ˈlɪpɪd/",
+    "partOfSpeech": "n.",
+    "translation": "脂質",
+    "example": "Olive oil is a rich source of healthy lipids.",
+    "exampleTranslation": "橄欖油是健康脂質的豐富來源。",
+    "createdAt": 1797947989935
+  },
+  {
     "id": "card_1797947825506",
     "front": "Ballpoint",
     "phonetic": "/ˈbɔːl.pɔɪnt/",
