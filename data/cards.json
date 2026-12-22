@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1797947825506",
+    "front": "Ballpoint",
+    "phonetic": "/ˈbɔːl.pɔɪnt/",
+    "partOfSpeech": "n.",
+    "translation": "原子筆",
+    "example": "He used a blue ballpoint to sign the important document.",
+    "exampleTranslation": "他用一支藍色原子筆簽署了這份重要文件。",
+    "createdAt": 1797947825506
+  },
+  {
     "id": "card_1797947748596",
     "front": "scrimp",
     "phonetic": "/skrɪmp/",
