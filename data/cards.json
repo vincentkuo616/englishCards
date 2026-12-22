@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1797948077556",
+    "front": "Radar",
+    "phonetic": "/ˈreɪdɑːr/",
+    "partOfSpeech": "n.",
+    "translation": "雷達",
+    "example": "The ship used radar to navigate through the thick fog.",
+    "exampleTranslation": "那艘船利用雷達在濃霧中航行。",
+    "createdAt": 1797948077556
+  },
+  {
     "id": "card_1797947989935",
     "front": "Lipid",
     "phonetic": "/ˈlɪpɪd/",
