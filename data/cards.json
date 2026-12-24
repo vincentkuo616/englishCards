@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112957447",
+    "front": "Orchards",
+    "phonetic": "/ˈɔːrtʃərdz/",
+    "partOfSpeech": "n.",
+    "translation": "果園",
+    "example": "The fresh apples were harvested from the local orchards.",
+    "exampleTranslation": "這些新鮮的蘋果是從當地果園收穫的。",
+    "createdAt": 1798112957447
+  },
+  {
     "id": "card_1798112887269",
     "front": "Pastrami",
     "phonetic": "/pəˈstrɑːmi/",
