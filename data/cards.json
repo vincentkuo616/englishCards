@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110082689",
+    "front": "Gig",
+    "phonetic": "/ɡɪɡ/",
+    "partOfSpeech": "n.",
+    "translation": "小型音樂會；臨時工作",
+    "example": "The band is playing a gig downtown tonight.",
+    "exampleTranslation": "這個樂團今晚在市中心有一場小型演出。",
+    "createdAt": 1798110082689
+  },
+  {
     "id": "card_1798109989149",
     "front": "Hoarse",
     "phonetic": "/hɔːrs/",
