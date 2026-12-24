@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111541304",
+    "front": "Ewe",
+    "phonetic": "/juː/",
+    "partOfSpeech": "n.",
+    "translation": "母綿羊",
+    "example": "The farmer fed the ewe and her lamb.",
+    "exampleTranslation": "農夫餵了母綿羊和牠的小羊。",
+    "createdAt": 1798111541304
+  },
+  {
     "id": "card_1798111489567",
     "front": "Oboe",
     "phonetic": "/ˈoʊboʊ/",
