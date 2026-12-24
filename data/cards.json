@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111714741",
+    "front": "Pal",
+    "phonetic": "/pæl/",
+    "partOfSpeech": "n.",
+    "translation": "朋友，死黨",
+    "example": "He has been my best pal since elementary school.",
+    "exampleTranslation": "他從小學起就是我最好的朋友。",
+    "createdAt": 1798111714741
+  },
+  {
     "id": "card_1798111699993",
     "front": "Apt",
     "phonetic": "/æpt/",
