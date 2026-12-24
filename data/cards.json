@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113302380",
+    "front": "Taciturn",
+    "phonetic": "/ˈtæsɪtɜːrn/",
+    "partOfSpeech": "adj.",
+    "translation": "沉默寡言的",
+    "example": "He was taciturn during the meeting, speaking only when absolutely necessary.",
+    "exampleTranslation": "他在會議上沉默寡言，只有在絕對必要時才發言。",
+    "createdAt": 1798113302380
+  },
+  {
     "id": "card_1798113275335",
     "front": "Bib",
     "phonetic": "/bɪb/",
