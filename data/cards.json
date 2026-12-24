@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111718797",
+    "front": "Chum",
+    "phonetic": "/tʃʌm/",
+    "partOfSpeech": "n.",
+    "translation": "好友、密友",
+    "example": "He went to the movies with his old chum.",
+    "exampleTranslation": "他和他的老朋友一起去看電影。",
+    "createdAt": 1798111718797
+  },
+  {
     "id": "card_1798111714741",
     "front": "Pal",
     "phonetic": "/pæl/",
