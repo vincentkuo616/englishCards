@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110827539",
+    "front": "Atolls",
+    "phonetic": "/ˈætɒlz/",
+    "partOfSpeech": "n.",
+    "translation": "環礁",
+    "example": "The ship sailed near the remote Pacific atolls.",
+    "exampleTranslation": "這艘船航行在偏遠的太平洋環礁附近。",
+    "createdAt": 1798110827539
+  },
+  {
     "id": "card_1798110737840",
     "front": "Pale",
     "phonetic": "/peɪl/",
