@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113159789",
+    "front": "Genetic",
+    "phonetic": "/dʒəˈnɛtɪk/",
+    "partOfSpeech": "adj.",
+    "translation": "基因的、遺傳學的",
+    "example": "Eye color is determined by genetic factors.",
+    "exampleTranslation": "眼睛的顏色是由基因因素決定的。",
+    "createdAt": 1798113159789
+  },
+  {
     "id": "card_1798113109387",
     "front": "Peal",
     "phonetic": "/piːl/",
