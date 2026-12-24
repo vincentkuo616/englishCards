@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113551853",
+    "front": "Dispute",
+    "phonetic": "/dɪˈspjuːt/",
+    "partOfSpeech": "n., v.",
+    "translation": "爭論，糾紛",
+    "example": "The two countries are in dispute over the border.",
+    "exampleTranslation": "兩國正就邊界問題產生爭端。",
+    "createdAt": 1798113551853
+  },
+  {
     "id": "card_1798113525765",
     "front": "Aerobic",
     "phonetic": "/eəˈroʊbɪk/",
