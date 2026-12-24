@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113341861",
+    "front": "Nab",
+    "phonetic": "/næb/",
+    "partOfSpeech": "v.",
+    "translation": "逮捕，抓獲",
+    "example": "The police managed to nab the thief just as he was escaping.",
+    "exampleTranslation": "警察剛好在小偷逃跑時將他逮捕。",
+    "createdAt": 1798113341861
+  },
+  {
     "id": "card_1798113326748",
     "front": "Easel",
     "phonetic": "/ˈiːzəl/",
