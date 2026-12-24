@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111451958",
+    "front": "Ilium",
+    "phonetic": "/ˈɪliəm/",
+    "partOfSpeech": "n.",
+    "translation": "髂骨",
+    "example": "The physician examined the fracture in the patient's ilium.",
+    "exampleTranslation": "內科醫生檢查了患者髂骨的骨折情況。",
+    "createdAt": 1798111451958
+  },
+  {
     "id": "card_1798111424193",
     "front": "Ibid",
     "phonetic": "/ˈɪbɪd/",
