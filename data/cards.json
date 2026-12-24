@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111822050",
+    "front": "Epochs",
+    "phonetic": "/ˈɛpəks/",
+    "partOfSpeech": "n.",
+    "translation": "時代；新紀元",
+    "example": "We are living in epochs of rapid technological change.",
+    "exampleTranslation": "我們正生活在科技快速變遷的時代中。",
+    "createdAt": 1798111822050
+  },
+  {
     "id": "card_1798111797355",
     "front": "Novice",
     "phonetic": "/ˈnɒvɪs/",
