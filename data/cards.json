@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110849848",
+    "front": "Mare",
+    "phonetic": "/mɛər/",
+    "partOfSpeech": "n.",
+    "translation": "母馬",
+    "example": "The farmer led the mare back to the stable.",
+    "exampleTranslation": "農夫把母馬牽回馬廄。",
+    "createdAt": 1798110849848
+  },
+  {
     "id": "card_1798110827539",
     "front": "Atolls",
     "phonetic": "/ˈætɒlz/",
