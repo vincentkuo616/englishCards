@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111934194",
+    "front": "Bran",
+    "phonetic": "/bræn/",
+    "partOfSpeech": "n.",
+    "translation": "麥麩",
+    "example": "Eating bran is a great way to add more fiber to your diet.",
+    "exampleTranslation": "吃麥麩是為飲食增加更多纖維的好方法。",
+    "createdAt": 1798111934194
+  },
+  {
     "id": "card_1798111923977",
     "front": "Husk",
     "phonetic": "/hʌsk/",
