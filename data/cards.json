@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113023918",
+    "front": "Endow",
+    "phonetic": "/ɪnˈdaʊ/",
+    "partOfSpeech": "v.",
+    "translation": "賦予、捐贈",
+    "example": "Nature has endowed her with great musical talent.",
+    "exampleTranslation": "大自然賦予她極高的音樂才華。",
+    "createdAt": 1798113023918
+  },
+  {
     "id": "card_1798113001706",
     "front": "Ritual",
     "phonetic": "/ˈrɪtʃuəl/",
