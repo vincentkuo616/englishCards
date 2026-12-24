@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113948682",
+    "front": "Vowel",
+    "phonetic": "/ˈvaʊəl/",
+    "partOfSpeech": "n.",
+    "translation": "母音，元音",
+    "example": "The letter 'A' is a vowel.",
+    "exampleTranslation": "字母 'A' 是一個母音。",
+    "createdAt": 1798113948682
+  },
+  {
     "id": "card_1798113934367",
     "front": "Billiard",
     "phonetic": "/ˈbɪljərd/",
