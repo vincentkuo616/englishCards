@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112239238",
+    "front": "Deli",
+    "phonetic": "/ˈdɛli/",
+    "partOfSpeech": "n.",
+    "translation": "熟食店",
+    "example": "Let's grab a sandwich from the deli down the street.",
+    "exampleTranslation": "我們去街那頭的熟食店買個三明治吧。",
+    "createdAt": 1798112239238
+  },
+  {
     "id": "card_1798112059016",
     "front": "Naysayer",
     "phonetic": "/ˈneɪseɪ.ər/",
