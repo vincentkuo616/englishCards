@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110135557",
+    "front": "Aghast",
+    "phonetic": "/əˈɡæst/",
+    "partOfSpeech": "adj.",
+    "translation": "驚駭的，嚇呆的",
+    "example": "She stood aghast at the sight of the destruction.",
+    "exampleTranslation": "看到眼前的毀壞景象，她驚駭得說不出話來。",
+    "createdAt": 1798110135557
+  },
+  {
     "id": "card_1798110118124",
     "front": "Fleet",
     "phonetic": "/fliːt/",
