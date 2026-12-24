@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110555606",
+    "front": "Bachelor",
+    "phonetic": "/ˈbætʃələr/",
+    "partOfSpeech": "n.",
+    "translation": "單身漢",
+    "example": "He has been a bachelor all his life.",
+    "exampleTranslation": "他一生都是單身漢。",
+    "createdAt": 1798110555606
+  },
+  {
     "id": "card_1798110527657",
     "front": "Oar",
     "phonetic": "/ɔːr/",
