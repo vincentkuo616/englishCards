@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112697547",
+    "front": "Allegory",
+    "phonetic": "/ˈæl.əˌɡɔː.ri/",
+    "partOfSpeech": "n.",
+    "translation": "寓言",
+    "example": "George Orwell's novel 'Animal Farm' is a political allegory.",
+    "exampleTranslation": "喬治·歐威爾的小說《動物農莊》是一部政治寓言。",
+    "createdAt": 1798112697547
+  },
+  {
     "id": "card_1798112652018",
     "front": "Pit",
     "phonetic": "/pɪt/",
