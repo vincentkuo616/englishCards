@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111659845",
+    "front": "Tray",
+    "phonetic": "/treɪ/",
+    "partOfSpeech": "n.",
+    "translation": "托盤",
+    "example": "She carried a tray of drinks to the table.",
+    "exampleTranslation": "她端了一托盤飲料到桌子旁。",
+    "createdAt": 1798111659845
+  },
+  {
     "id": "card_1798111643532",
     "front": "Conceited",
     "phonetic": "/kənˈsiː.tɪd/",
