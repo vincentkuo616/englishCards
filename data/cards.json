@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111634076",
+    "front": "Vain",
+    "phonetic": "/veɪn/",
+    "partOfSpeech": "adj.",
+    "translation": "自負的；徒勞的",
+    "example": "She is too vain to accept constructive criticism.",
+    "exampleTranslation": "她太自負了，聽不進建設性的批評。",
+    "createdAt": 1798111634076
+  },
+  {
     "id": "card_1798111599876",
     "front": "Warren",
     "phonetic": "/ˈwɒr.ən/",
