@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111359039",
+    "front": "Rig",
+    "phonetic": "/rɪɡ/",
+    "partOfSpeech": "n., v.",
+    "translation": "裝備；鑽油平台；作弊",
+    "example": "They set up a new oil rig in the North Sea.",
+    "exampleTranslation": "他們在北海建立了一個新的鑽油平台。",
+    "createdAt": 1798111359039
+  },
+  {
     "id": "card_1798111332957",
     "front": "Aloe",
     "phonetic": "/ˈæloʊ/",
