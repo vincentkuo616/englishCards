@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111213782",
+    "front": "Ruse",
+    "phonetic": "/ruːz/",
+    "partOfSpeech": "n.",
+    "translation": "詭計",
+    "example": "The thief used a clever ruse to distract the guards.",
+    "exampleTranslation": "那名小偷用一個聰明的詭計來分散警衛的注意。",
+    "createdAt": 1798111213782
+  },
+  {
     "id": "card_1798111153787",
     "front": "Motif",
     "phonetic": "/moʊˈtiːf/",
