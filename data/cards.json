@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110694641",
+    "front": "Carats",
+    "phonetic": "/ˈkærəts/",
+    "partOfSpeech": "n.",
+    "translation": "克拉（鑽石重量單位，carat的複數）",
+    "example": "This ring is made of gold and features a diamond with three carats.",
+    "exampleTranslation": "這枚戒指是金製的，並鑲有一顆三克拉的鑽石。",
+    "createdAt": 1798110694641
+  },
+  {
     "id": "card_1798110649751",
     "front": "Keepsake",
     "phonetic": "/ˈkiːp.seɪk/",
