@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111269421",
+    "front": "Listless",
+    "phonetic": "/ˈlɪst.ləs/",
+    "partOfSpeech": "adj.",
+    "translation": "無精打采的",
+    "example": "After the long flu, she felt listless and had no energy to work.",
+    "exampleTranslation": "大流感過後，她感到無精打采，沒有精力工作。",
+    "createdAt": 1798111269421
+  },
+  {
     "id": "card_1798111213782",
     "front": "Ruse",
     "phonetic": "/ruːz/",
