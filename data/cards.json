@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109989149",
+    "front": "Hoarse",
+    "phonetic": "/hɔːrs/",
+    "partOfSpeech": "adj.",
+    "translation": "嘶啞的",
+    "example": "He spoke in a hoarse voice after shouting at the game.",
+    "exampleTranslation": "他在比賽中大喊大叫後，聲音變得沙啞。",
+    "createdAt": 1798109989149
+  },
+  {
     "id": "card_1798109908984",
     "front": "Recess",
     "phonetic": "/ˈriːses/",
