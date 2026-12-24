@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111424193",
+    "front": "Ibid",
+    "phonetic": "/ˈɪbɪd/",
+    "partOfSpeech": "adv.",
+    "translation": "同上，在同處",
+    "example": "See chapter 1 for more details (ibid., p. 15).",
+    "exampleTranslation": "詳見第一章（同上，第15頁）。",
+    "createdAt": 1798111424193
+  },
+  {
     "id": "card_1798111407730",
     "front": "Burst",
     "phonetic": "/bɜːst/",
