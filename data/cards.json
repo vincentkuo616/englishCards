@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109774391",
+    "front": "Polemic",
+    "phonetic": "/pəˈlɛmɪk/",
+    "partOfSpeech": "n.",
+    "translation": "爭論；激烈的辯論",
+    "example": "His latest book is a fierce polemic against modern consumerism.",
+    "exampleTranslation": "他最近出版的新書是對現代消費主義的激烈抨擊。",
+    "createdAt": 1798109774391
+  },
+  {
     "id": "card_1798109764219",
     "front": "Diatribe",
     "phonetic": "/ˈdaɪətraɪb/",
