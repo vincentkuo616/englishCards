@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111923977",
+    "front": "Husk",
+    "phonetic": "/hʌsk/",
+    "partOfSpeech": "n.",
+    "translation": "外殼，果殼",
+    "example": "The farmer removed the husk from the corn.",
+    "exampleTranslation": "農夫剝去了玉米的外殼。",
+    "createdAt": 1798111923977
+  },
+  {
     "id": "card_1798111870473",
     "front": "Snappy",
     "phonetic": "/ˈsnæpi/",
