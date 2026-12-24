@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112887269",
+    "front": "Pastrami",
+    "phonetic": "/pəˈstrɑːmi/",
+    "partOfSpeech": "n.",
+    "translation": "燻牛肉",
+    "example": "He ordered a pastrami sandwich on rye bread for lunch.",
+    "exampleTranslation": "他午餐點了一個黑麥麵包燻牛肉三明治。",
+    "createdAt": 1798112887269
+  },
+  {
     "id": "card_1798112830401",
     "front": "Peony",
     "phonetic": "/ˈpiː.ə.ni/",
