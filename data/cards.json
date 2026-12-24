@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110649751",
+    "front": "Keepsake",
+    "phonetic": "/ˈkiːp.seɪk/",
+    "partOfSpeech": "n.",
+    "translation": "紀念品",
+    "example": "She keeps the old pocket watch as a keepsake from her grandfather.",
+    "exampleTranslation": "她把這隻舊懷錶留作她祖父的紀念品。",
+    "createdAt": 1798110649751
+  },
+  {
     "id": "card_1798110627235",
     "front": "Luminary",
     "phonetic": "/ˈluːmɪnəri/",
