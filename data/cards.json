@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113701227",
+    "front": "Buoy",
+    "phonetic": "/ˈbuːi/",
+    "partOfSpeech": "n.",
+    "translation": "浮標",
+    "example": "The boat was safely moored to the floating buoy.",
+    "exampleTranslation": "這艘船安全地繫在浮標上。",
+    "createdAt": 1798113701227
+  },
+  {
     "id": "card_1798113603736",
     "front": "Trunk",
     "phonetic": "/trʌŋk/",
