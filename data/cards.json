@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110311362",
+    "front": "Magnate",
+    "phonetic": "/ˈmæɡ.neɪt/",
+    "partOfSpeech": "n.",
+    "translation": "大亨，巨頭",
+    "example": "He is a media magnate who owns several newspapers and television channels.",
+    "exampleTranslation": "他是一位擁有數家報紙和電視頻道的媒體大亨。",
+    "createdAt": 1798110311362
+  },
+  {
     "id": "card_1798110267007",
     "front": "Dim",
     "phonetic": "/dɪm/",
