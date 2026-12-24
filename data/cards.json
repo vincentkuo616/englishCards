@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111599876",
+    "front": "Warren",
+    "phonetic": "/ˈwɒr.ən/",
+    "partOfSpeech": "n.",
+    "translation": "兔洞，兔子窩；擁擠的地方",
+    "example": "The old castle was a labyrinthine warren of secret passages.",
+    "exampleTranslation": "這座古城堡是一個錯綜複雜、佈滿祕密通道的兔子窩般的迷宮。",
+    "createdAt": 1798111599876
+  },
+  {
     "id": "card_1798111594617",
     "front": "Clover",
     "phonetic": "/ˈkloʊvər/",
