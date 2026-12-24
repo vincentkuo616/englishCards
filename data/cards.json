@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111098298",
+    "front": "Yeti",
+    "phonetic": "/ˈjɛti/",
+    "partOfSpeech": "n.",
+    "translation": "雪人",
+    "example": "Some hikers claim to have seen footprints left by the Yeti in the snow.",
+    "exampleTranslation": "有些登山者聲稱在雪地裡見過雪人留下的腳印。",
+    "createdAt": 1798111098298
+  },
+  {
     "id": "card_1798111076392",
     "front": "Chamber",
     "phonetic": "/ˈtʃeɪmbər/",
