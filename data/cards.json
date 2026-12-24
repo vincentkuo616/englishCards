@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111771530",
+    "front": "Stun",
+    "phonetic": "/stʌn/",
+    "partOfSpeech": "v.",
+    "translation": "使暈眩，使震驚",
+    "example": "The news of the accident began to stun everyone in the room.",
+    "exampleTranslation": "事故的消息開始讓房間裡的每個人感到震驚。",
+    "createdAt": 1798111771530
+  },
+  {
     "id": "card_1798111742400",
     "front": "Kinetics",
     "phonetic": "/kəˈnɛtɪks/",
