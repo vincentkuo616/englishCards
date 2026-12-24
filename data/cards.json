@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112529296",
+    "front": "Agave",
+    "phonetic": "/əˈɡɑːvi/",
+    "partOfSpeech": "n.",
+    "translation": "龍舌蘭",
+    "example": "Tequila is an alcoholic beverage made from the blue agave plant.",
+    "exampleTranslation": "龍舌蘭酒是一種由藍色龍舌蘭植物製成的含酒精飲料。",
+    "createdAt": 1798112529296
+  },
+  {
     "id": "card_1798112444417",
     "front": "Tame",
     "phonetic": "/teɪm/",
