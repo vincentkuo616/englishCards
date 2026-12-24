@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113426603",
+    "front": "Yield",
+    "phonetic": "/jiːld/",
+    "partOfSpeech": "v., n.",
+    "translation": "產出、屈服、讓步",
+    "example": "The new methods yield better results.",
+    "exampleTranslation": "新方法產生了更好的結果。",
+    "createdAt": 1798113426603
+  },
+  {
     "id": "card_1798113401550",
     "front": "Pesto",
     "phonetic": "/ˈpɛstoʊ/",
