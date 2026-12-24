@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110627235",
+    "front": "Luminary",
+    "phonetic": "/ˈluːmɪnəri/",
+    "partOfSpeech": "n.",
+    "translation": "傑出人物；名人；發光體",
+    "example": "She is a leading luminary in the field of quantum physics.",
+    "exampleTranslation": "她是量子物理學領域的權威傑出人物。",
+    "createdAt": 1798110627235
+  },
+  {
     "id": "card_1798110555606",
     "front": "Bachelor",
     "phonetic": "/ˈbætʃələr/",
