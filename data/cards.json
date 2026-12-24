@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113558974",
+    "front": "Finely",
+    "phonetic": "/ˈfaɪnli/",
+    "partOfSpeech": "adv.",
+    "translation": "精細地",
+    "example": "She sliced the vegetables finely for the soup.",
+    "exampleTranslation": "她把蔬菜切得很細，以便做湯。",
+    "createdAt": 1798113558974
+  },
+  {
     "id": "card_1798113551853",
     "front": "Dispute",
     "phonetic": "/dɪˈspjuːt/",
