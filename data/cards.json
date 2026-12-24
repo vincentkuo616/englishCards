@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112377590",
+    "front": "Citron",
+    "phonetic": "/ˈsɪtrən/",
+    "partOfSpeech": "n.",
+    "translation": "香椽",
+    "example": "Citron is a large fragrant citrus fruit with a thick rind.",
+    "exampleTranslation": "香椽是一種帶有厚皮的大型芳香柑橘類水果。",
+    "createdAt": 1798112377590
+  },
+  {
     "id": "card_1798112364568",
     "front": "Tilt",
     "phonetic": "/tɪlt/",
