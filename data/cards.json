@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110914352",
+    "front": "Cinnamon",
+    "phonetic": "/ˈsɪnəmən/",
+    "partOfSpeech": "n.",
+    "translation": "肉桂",
+    "example": "She sprinkled some cinnamon on top of her coffee.",
+    "exampleTranslation": "她在咖啡上面撒了一些肉桂粉。",
+    "createdAt": 1798110914352
+  },
+  {
     "id": "card_1798110849848",
     "front": "Mare",
     "phonetic": "/mɛər/",
