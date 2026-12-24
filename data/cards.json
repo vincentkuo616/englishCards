@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111076392",
+    "front": "Chamber",
+    "phonetic": "/ˈtʃeɪmbər/",
+    "partOfSpeech": "n.",
+    "translation": "室，房間，議事廳",
+    "example": "The politicians gathered in the main chamber to discuss the new bill.",
+    "exampleTranslation": "政治家們聚集在主議事廳討論新法案。",
+    "createdAt": 1798111076392
+  },
+  {
     "id": "card_1798111059648",
     "front": "Timid",
     "phonetic": "/ˈtɪm.ɪd/",
