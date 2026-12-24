@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112652018",
+    "front": "Pit",
+    "phonetic": "/pɪt/",
+    "partOfSpeech": "n., v.",
+    "translation": "坑，陷阱，凹處",
+    "example": "He fell into a deep pit in the garden.",
+    "exampleTranslation": "他掉進花園裡的一個深坑。",
+    "createdAt": 1798112652018
+  },
+  {
     "id": "card_1798112628158",
     "front": "Sieve",
     "phonetic": "/sɪv/",
