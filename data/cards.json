@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109704843",
+    "front": "Tortilla",
+    "phonetic": "/tɔːrˈtiːjə/",
+    "partOfSpeech": "n.",
+    "translation": "墨西哥薄餅",
+    "example": "She wrapped the chicken and vegetables in a warm tortilla.",
+    "exampleTranslation": "她把雞肉和蔬菜捲在溫熱的墨西哥薄餅裡。",
+    "createdAt": 1798109704843
+  },
+  {
     "id": "card_1797948077556",
     "front": "Radar",
     "phonetic": "/ˈreɪdɑːr/",
