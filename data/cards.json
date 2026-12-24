@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112059016",
+    "front": "Naysayer",
+    "phonetic": "/ˈneɪseɪ.ər/",
+    "partOfSpeech": "n.",
+    "translation": "反對者",
+    "example": "Even though the project seemed promising, the naysayer in the team kept pointing out potential problems.",
+    "exampleTranslation": "即使這個計畫看起來很有前景，團隊中的反對者仍不斷指出可能的問題。",
+    "createdAt": 1798112059016
+  },
+  {
     "id": "card_1798112052177",
     "front": "Cynic",
     "phonetic": "/ˈsɪnɪk/",
