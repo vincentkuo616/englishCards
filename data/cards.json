@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112567297",
+    "front": "Emu",
+    "phonetic": "/ˈiːmjuː/",
+    "partOfSpeech": "n.",
+    "translation": "鴯鶓",
+    "example": "The emu is a large, flightless bird native to Australia.",
+    "exampleTranslation": "鴯鶓是一種原產於澳洲的大型走禽。",
+    "createdAt": 1798112567297
+  },
+  {
     "id": "card_1798112557041",
     "front": "Lair",
     "phonetic": "/lɛər/",
