@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113838008",
+    "front": "Yard",
+    "phonetic": "/jɑːrd/",
+    "partOfSpeech": "n.",
+    "translation": "碼（長度單位）；庭院",
+    "example": "The children are playing football in the yard.",
+    "exampleTranslation": "孩子們正在庭院裡踢足球。",
+    "createdAt": 1798113838008
+  },
+  {
     "id": "card_1798113733876",
     "front": "Lid",
     "phonetic": "/lɪd/",
