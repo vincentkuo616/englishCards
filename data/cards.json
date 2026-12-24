@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110267007",
+    "front": "Dim",
+    "phonetic": "/dɪm/",
+    "partOfSpeech": "adj.",
+    "translation": "昏暗的",
+    "example": "The lights in the restaurant were dim.",
+    "exampleTranslation": "餐廳裡的燈光很昏暗。",
+    "createdAt": 1798110267007
+  },
+  {
     "id": "card_1798110216930",
     "front": "Thrift",
     "phonetic": "/θrɪft/",
