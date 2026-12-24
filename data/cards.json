@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113386399",
+    "front": "Wager",
+    "phonetic": "/ˈweɪ.dʒɚ/",
+    "partOfSpeech": "n., v.",
+    "translation": "賭注，打賭",
+    "example": "I place a wager that our team will win the championship.",
+    "exampleTranslation": "我打賭我們隊會贏得冠軍。",
+    "createdAt": 1798113386399
+  },
+  {
     "id": "card_1798113341861",
     "front": "Nab",
     "phonetic": "/næb/",
