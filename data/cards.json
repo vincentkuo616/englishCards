@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113089776",
+    "front": "Acid",
+    "phonetic": "/ˈæsɪd/",
+    "partOfSpeech": "n., adj.",
+    "translation": "酸；酸的",
+    "example": "Lemon juice has a strong acid taste.",
+    "exampleTranslation": "檸檬汁有濃烈的酸味。",
+    "createdAt": 1798113089776
+  },
+  {
     "id": "card_1798113055216",
     "front": "Terrain",
     "phonetic": "/təˈreɪn/",
