@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109908984",
+    "front": "Recess",
+    "phonetic": "/ˈriːses/",
+    "partOfSpeech": "n.",
+    "translation": "下課；休息",
+    "example": "The children ran out to the playground during recess.",
+    "exampleTranslation": "孩子們在下課時跑到了操場上。",
+    "createdAt": 1798109908984
+  },
+  {
     "id": "card_1798109863322",
     "front": "Repast",
     "phonetic": "/ˈriːpæst/",
