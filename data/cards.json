@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112319223",
+    "front": "Isle",
+    "phonetic": "/aɪl/",
+    "partOfSpeech": "n.",
+    "translation": "島",
+    "example": "They spent their vacation on a small tropical isle.",
+    "exampleTranslation": "他们在一個熱帶小島上度過假期。",
+    "createdAt": 1798112319223
+  },
+  {
     "id": "card_1798112286487",
     "front": "Fade",
     "phonetic": "/feɪd/",
