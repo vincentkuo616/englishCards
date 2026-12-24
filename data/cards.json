@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112557041",
+    "front": "Lair",
+    "phonetic": "/lɛər/",
+    "partOfSpeech": "n.",
+    "translation": "獸穴；巢穴",
+    "example": "The bear retreated to its lair for the winter.",
+    "exampleTranslation": "這隻熊退回牠的巢穴過冬。",
+    "createdAt": 1798112557041
+  },
+  {
     "id": "card_1798112551152",
     "front": "Den",
     "phonetic": "/dɛn/",
