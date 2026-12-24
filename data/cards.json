@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112444417",
+    "front": "Tame",
+    "phonetic": "/teɪm/",
+    "partOfSpeech": "adj.",
+    "translation": "溫馴的",
+    "example": "The wild fox eventually became tame enough to eat from her hand.",
+    "exampleTranslation": "這隻野狐狸最終變得夠溫馴，會從她手中吃東西。",
+    "createdAt": 1798112444417
+  },
+  {
     "id": "card_1798112377590",
     "front": "Citron",
     "phonetic": "/ˈsɪtrən/",
