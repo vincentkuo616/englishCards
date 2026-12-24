@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113730729",
+    "front": "Dam",
+    "phonetic": "/dæm/",
+    "partOfSpeech": "n.",
+    "translation": "水壩",
+    "example": "The beaver built a strong dam across the river.",
+    "exampleTranslation": "海狸在河上築了一座堅固的水壩。",
+    "createdAt": 1798113730729
+  },
+  {
     "id": "card_1798113701227",
     "front": "Buoy",
     "phonetic": "/ˈbuːi/",
