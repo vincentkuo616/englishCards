@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113525765",
+    "front": "Aerobic",
+    "phonetic": "/eəˈroʊbɪk/",
+    "partOfSpeech": "adj.",
+    "translation": "有氧的",
+    "example": "She goes to the gym three times a week for aerobic exercise.",
+    "exampleTranslation": "她一星期去健身房三次做有氧運動。",
+    "createdAt": 1798113525765
+  },
+  {
     "id": "card_1798113465535",
     "front": "Sludge",
     "phonetic": "/slʌdʒ/",
