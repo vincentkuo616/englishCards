@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111567345",
+    "front": "Legume",
+    "phonetic": "/ˈlɛɡjuːm/",
+    "partOfSpeech": "n.",
+    "translation": "豆類",
+    "example": "Beans, lentils, and peas are all common types of legume.",
+    "exampleTranslation": "豆類、小扁豆和豌豆都是常見的豆類植物。",
+    "createdAt": 1798111567345
+  },
+  {
     "id": "card_1798111541304",
     "front": "Ewe",
     "phonetic": "/juː/",
