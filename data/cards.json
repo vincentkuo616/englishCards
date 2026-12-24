@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112364568",
+    "front": "Tilt",
+    "phonetic": "/tɪlt/",
+    "partOfSpeech": "v., n.",
+    "translation": "傾斜",
+    "example": "He gave his head a tilt to listen more closely.",
+    "exampleTranslation": "他把頭傾斜了一下，以便聽得更清楚。",
+    "createdAt": 1798112364568
+  },
+  {
     "id": "card_1798112339526",
     "front": "Xeric",
     "phonetic": "/ˈzɪərɪk/",
