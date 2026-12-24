@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113256023",
+    "front": "Tongue",
+    "phonetic": "/tʌŋ/",
+    "partOfSpeech": "n.",
+    "translation": "舌頭",
+    "example": "She bit her tongue to avoid saying something angry.",
+    "exampleTranslation": "她咬住舌頭，以免說出氣話。",
+    "createdAt": 1798113256023
+  },
+  {
     "id": "card_1798113232239",
     "front": "Ion",
     "phonetic": "/ˈaɪ.ɒn/",
