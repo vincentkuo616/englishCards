@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110713370",
+    "front": "Weary",
+    "phonetic": "/ˈwɪəri/",
+    "partOfSpeech": "adj.",
+    "translation": "疲倦的，疲勞的",
+    "example": "She felt too weary to continue her work after the long hike.",
+    "exampleTranslation": "長途健行後，她覺得太累了，無法繼續工作。",
+    "createdAt": 1798110713370
+  },
+  {
     "id": "card_1798110694641",
     "front": "Carats",
     "phonetic": "/ˈkærəts/",
