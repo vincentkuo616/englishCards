@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111017335",
+    "front": "Baguette",
+    "phonetic": "/bæˈɡɛt/",
+    "partOfSpeech": "n.",
+    "translation": "法式長麵包",
+    "example": "She bought a fresh baguette and some cheese from the local bakery.",
+    "exampleTranslation": "她從當地麵包店買了一條新鮮的法式長麵包和一些起司。",
+    "createdAt": 1798111017335
+  },
+  {
     "id": "card_1798110965853",
     "front": "Troll",
     "phonetic": "/troʊl/",
