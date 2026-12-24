@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111059648",
+    "front": "Timid",
+    "phonetic": "/ˈtɪm.ɪd/",
+    "partOfSpeech": "adj.",
+    "translation": "膽小的，羞怯的",
+    "example": "The timid puppy hid behind its mother when the stranger approached.",
+    "exampleTranslation": "當陌生人靠近時，那隻膽小的小狗躲在了媽媽身後。",
+    "createdAt": 1798111059648
+  },
+  {
     "id": "card_1798111017335",
     "front": "Baguette",
     "phonetic": "/bæˈɡɛt/",
