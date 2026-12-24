@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110447320",
+    "front": "Beards",
+    "phonetic": "/bɪədz/",
+    "partOfSpeech": "n.",
+    "translation": "鬍子",
+    "example": "He decided to grow a beard for the winter.",
+    "exampleTranslation": "他決定在冬天留鬍子。",
+    "createdAt": 1798110447320
+  },
+  {
     "id": "card_1798110396289",
     "front": "Elk",
     "phonetic": "/ɛlk/",
