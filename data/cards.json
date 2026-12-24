@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113603736",
+    "front": "Trunk",
+    "phonetic": "/trʌŋk/",
+    "partOfSpeech": "n.",
+    "translation": "樹幹；行李箱；車尾箱",
+    "example": "He packed his clothes into the trunk of the car.",
+    "exampleTranslation": "他把衣服打包放進汽車的後行李箱。",
+    "createdAt": 1798113603736
+  },
+  {
     "id": "card_1798113558974",
     "front": "Finely",
     "phonetic": "/ˈfaɪnli/",
