@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110477111",
+    "front": "Acrobat",
+    "phonetic": "/ˈæk.rə.bæt/",
+    "partOfSpeech": "n.",
+    "translation": "雜技演員",
+    "example": "The acrobat performed a breathtaking flip on the high wire.",
+    "exampleTranslation": "那名雜技演員在高空鋼索上表演了一個驚人的翻騰動作。",
+    "createdAt": 1798110477111
+  },
+  {
     "id": "card_1798110447320",
     "front": "Beards",
     "phonetic": "/bɪədz/",
