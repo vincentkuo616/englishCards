@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113962371",
+    "front": "Tropics",
+    "phonetic": "/ˈtrɒpɪks/",
+    "partOfSpeech": "n.",
+    "translation": "熱帶地區",
+    "example": "Many exotic fruits grow well in the tropics.",
+    "exampleTranslation": "許多外來水果在熱帶地區生長得很好。",
+    "createdAt": 1798113962371
+  },
+  {
     "id": "card_1798113948682",
     "front": "Vowel",
     "phonetic": "/ˈvaʊəl/",
