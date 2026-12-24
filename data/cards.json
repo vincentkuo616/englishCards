@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112014124",
+    "front": "Peeler",
+    "phonetic": "/ˈpiːlər/",
+    "partOfSpeech": "n.",
+    "translation": "削皮器",
+    "example": "She used a vegetable peeler to peel the potatoes.",
+    "exampleTranslation": "她用蔬菜削皮器来削马铃薯的皮。",
+    "createdAt": 1798112014124
+  },
+  {
     "id": "card_1798111947540",
     "front": "Glide",
     "phonetic": "/ɡlaɪd/",
