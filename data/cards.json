@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111643532",
+    "front": "Conceited",
+    "phonetic": "/kənˈsiː.tɪd/",
+    "partOfSpeech": "adj.",
+    "translation": "自負的",
+    "example": "He is so conceited that he always talks about his own achievements.",
+    "exampleTranslation": "他太自負了，總是談論自己的成就。",
+    "createdAt": 1798111643532
+  },
+  {
     "id": "card_1798111634076",
     "front": "Vain",
     "phonetic": "/veɪn/",
