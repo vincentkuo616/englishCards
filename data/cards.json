@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111699993",
+    "front": "Apt",
+    "phonetic": "/æpt/",
+    "partOfSpeech": "adj.",
+    "translation": "恰當的；易於...的；聰明的",
+    "example": "He is an apt student who learns very quickly.",
+    "exampleTranslation": "他是一個學習非常快的聰明學生。",
+    "createdAt": 1798111699993
+  },
+  {
     "id": "card_1798111659845",
     "front": "Tray",
     "phonetic": "/treɪ/",
