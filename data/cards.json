@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113275335",
+    "front": "Bib",
+    "phonetic": "/bɪb/",
+    "partOfSpeech": "n.",
+    "translation": "圍兜",
+    "example": "The baby wore a colorful bib while eating his cereal.",
+    "exampleTranslation": "寶寶吃麥片時戴著一個色彩繽紛的圍兜。",
+    "createdAt": 1798113275335
+  },
+  {
     "id": "card_1798113256023",
     "front": "Tongue",
     "phonetic": "/tʌŋ/",
