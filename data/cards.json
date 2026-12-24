@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113465535",
+    "front": "Sludge",
+    "phonetic": "/slʌdʒ/",
+    "partOfSpeech": "n.",
+    "translation": "污泥，沉澱物",
+    "example": "The factory was fined for dumping toxic sludge into the river.",
+    "exampleTranslation": "該工廠因將有毒污泥傾倒進河裡而被罰款。",
+    "createdAt": 1798113465535
+  },
+  {
     "id": "card_1798113426603",
     "front": "Yield",
     "phonetic": "/jiːld/",
