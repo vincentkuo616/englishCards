@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110349416",
+    "front": "Stripes",
+    "phonetic": "/straɪps/",
+    "partOfSpeech": "n.",
+    "translation": "條紋",
+    "example": "He is wearing a shirt with blue and white stripes.",
+    "exampleTranslation": "他正穿著一件有藍白條紋的襯衫。",
+    "createdAt": 1798110349416
+  },
+  {
     "id": "card_1798110311362",
     "front": "Magnate",
     "phonetic": "/ˈmæɡ.neɪt/",
