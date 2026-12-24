@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113903552",
+    "front": "Limos",
+    "phonetic": "/ˈlɪmoʊz/",
+    "partOfSpeech": "n.",
+    "translation": "豪華轎車（複數）",
+    "example": "We booked three limos for the wedding.",
+    "exampleTranslation": "我們為婚禮預訂了三輛豪華轎車。",
+    "createdAt": 1798113903552
+  },
+  {
     "id": "card_1798113845688",
     "front": "Patio",
     "phonetic": "/ˈpæti.oʊ/",
