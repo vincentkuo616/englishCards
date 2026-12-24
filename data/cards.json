@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111947540",
+    "front": "Glide",
+    "phonetic": "/ɡlaɪd/",
+    "partOfSpeech": "v., n.",
+    "translation": "滑翔，滑行",
+    "example": "The eagle spread its wings and began to glide effortlessly through the air.",
+    "exampleTranslation": "老鹰张开翅膀，开始在空中毫不费力地滑翔。",
+    "createdAt": 1798111947540
+  },
+  {
     "id": "card_1798111934194",
     "front": "Bran",
     "phonetic": "/bræn/",
