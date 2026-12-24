@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111332957",
+    "front": "Aloe",
+    "phonetic": "/ˈæloʊ/",
+    "partOfSpeech": "n.",
+    "translation": "蘆薈",
+    "example": "She applied fresh aloe to soothe her sunburned skin.",
+    "exampleTranslation": "她塗抹新鮮的蘆薈來舒緩曬傷的皮膚。",
+    "createdAt": 1798111332957
+  },
+  {
     "id": "card_1798111304220",
     "front": "Rickshaw",
     "phonetic": "/ˈrɪk.ʃɔː/",
