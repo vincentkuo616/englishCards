@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112628158",
+    "front": "Sieve",
+    "phonetic": "/sɪv/",
+    "partOfSpeech": "n.",
+    "translation": "篩子",
+    "example": "She used a sieve to strain the lumps from the flour.",
+    "exampleTranslation": "她用篩子把麵粉裡的結塊濾掉。",
+    "createdAt": 1798112628158
+  },
+  {
     "id": "card_1798112567297",
     "front": "Emu",
     "phonetic": "/ˈiːmjuː/",
