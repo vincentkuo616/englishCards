@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109817990",
+    "front": "Stasis",
+    "phonetic": "/ˈsteɪsɪs/",
+    "partOfSpeech": "n.",
+    "translation": "停滯，平衡狀態",
+    "example": "The company's growth has been in stasis for the past two years.",
+    "exampleTranslation": "過去兩年中，該公司的發展一直處於停滯狀態。",
+    "createdAt": 1798109817990
+  },
+  {
     "id": "card_1798109795595",
     "front": "Succulent",
     "phonetic": "/səˈkjuːlənt/",
