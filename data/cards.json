@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112032122",
+    "front": "Patty",
+    "phonetic": "/ˈpæti/",
+    "partOfSpeech": "n.",
+    "translation": "肉餅、小圓餅",
+    "example": "He put a juicy beef patty on the bun.",
+    "exampleTranslation": "他在麵包上放了一塊多汁的牛肉餅。",
+    "createdAt": 1798112032122
+  },
+  {
     "id": "card_1798112014124",
     "front": "Peeler",
     "phonetic": "/ˈpiːlər/",
