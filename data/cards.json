@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113733876",
+    "front": "Lid",
+    "phonetic": "/lɪd/",
+    "partOfSpeech": "n.",
+    "translation": "蓋子",
+    "example": "Please put the lid back on the jar.",
+    "exampleTranslation": "請把罐子的蓋子蓋回去。",
+    "createdAt": 1798113733876
+  },
+  {
     "id": "card_1798113730729",
     "front": "Dam",
     "phonetic": "/dæm/",
