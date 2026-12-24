@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112972745",
+    "front": "Tee",
+    "phonetic": "/tiː/",
+    "partOfSpeech": "n.",
+    "translation": "T恤；高爾夫球座",
+    "example": "He is wearing a plain white tee and jeans.",
+    "exampleTranslation": "他穿着一件素色白T恤和牛仔褲。",
+    "createdAt": 1798112972745
+  },
+  {
     "id": "card_1798112957447",
     "front": "Orchards",
     "phonetic": "/ˈɔːrtʃərdz/",
