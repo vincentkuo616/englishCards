@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113934367",
+    "front": "Billiard",
+    "phonetic": "/ˈbɪljərd/",
+    "partOfSpeech": "n.",
+    "translation": "撞球",
+    "example": "He played a game of billiards with his friends at the club.",
+    "exampleTranslation": "他在俱樂部和朋友們打了一場撞球。",
+    "createdAt": 1798113934367
+  },
+  {
     "id": "card_1798113916441",
     "front": "Sow",
     "phonetic": "/soʊ/",
