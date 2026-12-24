@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110965853",
+    "front": "Troll",
+    "phonetic": "/troʊl/",
+    "partOfSpeech": "n., v.",
+    "translation": "網路酸民、惡作劇、釣魚",
+    "example": "He loves to leave inflammatory comments just to troll other users.",
+    "exampleTranslation": "他喜歡留下煽動性的評論，只是為了去釣魚惡搞其他用戶。",
+    "createdAt": 1798110965853
+  },
+  {
     "id": "card_1798110950881",
     "front": "Fort",
     "phonetic": "/fɔːrt/",
