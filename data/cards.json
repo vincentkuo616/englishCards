@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110118124",
+    "front": "Fleet",
+    "phonetic": "/fliːt/",
+    "partOfSpeech": "n.",
+    "translation": "艦隊",
+    "example": "The navy sent a fleet of ships to the region.",
+    "exampleTranslation": "海軍派遣了一支艦隊前往該地區。",
+    "createdAt": 1798110118124
+  },
+  {
     "id": "card_1798110104051",
     "front": "Surefire",
     "phonetic": "/ˈʃʊərˌfaɪər/",
