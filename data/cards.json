@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113001706",
+    "front": "Ritual",
+    "phonetic": "/ˈrɪtʃuəl/",
+    "partOfSpeech": "n.",
+    "translation": "儀式",
+    "example": "Lighting candles before sleeping is part of her nightly ritual.",
+    "exampleTranslation": "睡前點蠟燭是她夜間儀式的一部分。",
+    "createdAt": 1798113001706
+  },
+  {
     "id": "card_1798112972745",
     "front": "Tee",
     "phonetic": "/tiː/",
