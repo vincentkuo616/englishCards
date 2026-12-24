@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111304220",
+    "front": "Rickshaw",
+    "phonetic": "/ˈrɪk.ʃɔː/",
+    "partOfSpeech": "n.",
+    "translation": "人力車",
+    "example": "They took a ride in a rickshaw through the busy streets of the old city.",
+    "exampleTranslation": "他們坐著人力車穿過古城繁華的街道。",
+    "createdAt": 1798111304220
+  },
+  {
     "id": "card_1798111269421",
     "front": "Listless",
     "phonetic": "/ˈlɪst.ləs/",
