@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113845688",
+    "front": "Patio",
+    "phonetic": "/ˈpæti.oʊ/",
+    "partOfSpeech": "n.",
+    "translation": "露台，庭院",
+    "example": "We had dinner on the patio last night.",
+    "exampleTranslation": "我們昨晚在露台上吃晚餐。",
+    "createdAt": 1798113845689
+  },
+  {
     "id": "card_1798113838008",
     "front": "Yard",
     "phonetic": "/jɑːrd/",
