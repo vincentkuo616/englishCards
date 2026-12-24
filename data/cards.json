@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109795595",
+    "front": "Succulent",
+    "phonetic": "/səˈkjuːlənt/",
+    "partOfSpeech": "adj.",
+    "translation": "多汁的；肉質植物",
+    "example": "Aloe vera is a popular succulent plant that requires very little water.",
+    "exampleTranslation": "蘆薈是一種受歡迎的多汁植物，只需要很少的水。",
+    "createdAt": 1798109795595
+  },
+  {
     "id": "card_1798109774391",
     "front": "Polemic",
     "phonetic": "/pəˈlɛmɪk/",
