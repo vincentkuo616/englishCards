@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112339526",
+    "front": "Xeric",
+    "phonetic": "/ˈzɪərɪk/",
+    "partOfSpeech": "adj.",
+    "translation": "旱生植物的，需水少的",
+    "example": "Cacti are xeric plants that can survive in extremely dry environments.",
+    "exampleTranslation": "仙人掌是能在極度乾燥環境中生存的旱生植物。",
+    "createdAt": 1798112339526
+  },
+  {
     "id": "card_1798112319223",
     "front": "Isle",
     "phonetic": "/aɪl/",
