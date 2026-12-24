@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110396289",
+    "front": "Elk",
+    "phonetic": "/ɛlk/",
+    "partOfSpeech": "n.",
+    "translation": "麋鹿",
+    "example": "We saw a majestic elk standing by the edge of the forest.",
+    "exampleTranslation": "我們看到一隻雄偉的麋鹿站在森林邊緣。",
+    "createdAt": 1798110396289
+  },
+  {
     "id": "card_1798110386763",
     "front": "Ottoman",
     "phonetic": "/ˈɒtəmən/",
