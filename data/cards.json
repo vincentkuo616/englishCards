@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112551152",
+    "front": "Den",
+    "phonetic": "/dɛn/",
+    "partOfSpeech": "n.",
+    "translation": "獸穴；隱蔽處",
+    "example": "The wolf returned to its den before nightfall.",
+    "exampleTranslation": "狼在夜幕降臨前回到了它的獸穴。",
+    "createdAt": 1798112551152
+  },
+  {
     "id": "card_1798112529296",
     "front": "Agave",
     "phonetic": "/əˈɡɑːvi/",
