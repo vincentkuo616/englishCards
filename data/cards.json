@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113326748",
+    "front": "Easel",
+    "phonetic": "/ˈiːzəl/",
+    "partOfSpeech": "n.",
+    "translation": "畫架",
+    "example": "The artist placed a blank canvas on the easel and began to paint.",
+    "exampleTranslation": "藝術家將一塊空白畫布放在畫架上，開始作畫。",
+    "createdAt": 1798113326748
+  },
+  {
     "id": "card_1798113302380",
     "front": "Taciturn",
     "phonetic": "/ˈtæsɪtɜːrn/",
