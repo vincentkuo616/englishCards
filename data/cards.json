@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113194198",
+    "front": "Paw",
+    "phonetic": "/pɔː/",
+    "partOfSpeech": "n.",
+    "translation": "爪",
+    "example": "The cat hurt its paw while chasing a mouse.",
+    "exampleTranslation": "這隻貓在追老鼠時弄傷了它的爪子。",
+    "createdAt": 1798113194198
+  },
+  {
     "id": "card_1798113159789",
     "front": "Genetic",
     "phonetic": "/dʒəˈnɛtɪk/",
