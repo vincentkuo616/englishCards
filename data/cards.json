@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110104051",
+    "front": "Surefire",
+    "phonetic": "/ˈʃʊərˌfaɪər/",
+    "partOfSpeech": "adj.",
+    "translation": "必勝的",
+    "example": "He came up with a surefire plan to win the election.",
+    "exampleTranslation": "他想出了一個必勝的選舉計畫。",
+    "createdAt": 1798110104051
+  },
+  {
     "id": "card_1798110082689",
     "front": "Gig",
     "phonetic": "/ɡɪɡ/",
