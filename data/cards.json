@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113916441",
+    "front": "Sow",
+    "phonetic": "/soʊ/",
+    "partOfSpeech": "v.",
+    "translation": "播種",
+    "example": "She sowed the seeds in the garden early spring.",
+    "exampleTranslation": "她在春初把種子播在花園裡。",
+    "createdAt": 1798113916441
+  },
+  {
     "id": "card_1798113903552",
     "front": "Limos",
     "phonetic": "/ˈlɪmoʊz/",
