@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109863322",
+    "front": "Repast",
+    "phonetic": "/ˈriːpæst/",
+    "partOfSpeech": "n.",
+    "translation": "餐，宴席，膳食",
+    "example": "After a long hike, we enjoyed a hearty repast by the campfire.",
+    "exampleTranslation": "經過長時間的徒步旅行後，我們在營火旁享用了一頓豐盛的餐點。",
+    "createdAt": 1798109863322
+  },
+  {
     "id": "card_1798109838209",
     "front": "Oomph",
     "phonetic": "/ʊmp/",
