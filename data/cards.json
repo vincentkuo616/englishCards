@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111594617",
+    "front": "Clover",
+    "phonetic": "/ˈkloʊvər/",
+    "partOfSpeech": "n.",
+    "translation": "三葉草",
+    "example": "A four‑leaf clover is considered a symbol of good luck.",
+    "exampleTranslation": "四葉的三葉草被視為幸運的象徵。",
+    "createdAt": 1798111594617
+  },
+  {
     "id": "card_1798111567345",
     "front": "Legume",
     "phonetic": "/ˈlɛɡjuːm/",
