@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111870473",
+    "front": "Snappy",
+    "phonetic": "/ˈsnæpi/",
+    "partOfSpeech": "adj.",
+    "translation": "俐落的；活潑的",
+    "example": "She gave a snappy reply to his question.",
+    "exampleTranslation": "她對他的問題給了個俐落的回覆。",
+    "createdAt": 1798111870473
+  },
+  {
     "id": "card_1798111822050",
     "front": "Epochs",
     "phonetic": "/ˈɛpəks/",
