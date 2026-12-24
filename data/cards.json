@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798112286487",
+    "front": "Fade",
+    "phonetic": "/feɪd/",
+    "partOfSpeech": "v.",
+    "translation": "褪色；逐漸消失",
+    "example": "The colors of the flag began to fade in the strong sunlight.",
+    "exampleTranslation": "國旗的顏色在強烈陽光下開始褪色。",
+    "createdAt": 1798112286487
+  },
+  {
     "id": "card_1798112239238",
     "front": "Deli",
     "phonetic": "/ˈdɛli/",
