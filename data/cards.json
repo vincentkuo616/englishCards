@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111797355",
+    "front": "Novice",
+    "phonetic": "/ˈnɒvɪs/",
+    "partOfSpeech": "n.",
+    "translation": "新手，初學者",
+    "example": "This yoga class is suitable for both novices and experienced practitioners.",
+    "exampleTranslation": "這個瑜伽班適合新手和有經驗的練習者。",
+    "createdAt": 1798111797355
+  },
+  {
     "id": "card_1798111771530",
     "front": "Stun",
     "phonetic": "/stʌn/",
