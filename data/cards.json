@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111153787",
+    "front": "Motif",
+    "phonetic": "/moʊˈtiːf/",
+    "partOfSpeech": "n.",
+    "translation": "主題，主旨，母題",
+    "example": "The recurring motif of water in the novel symbolizes purification.",
+    "exampleTranslation": "小說中反覆出現的水的主題象徵著淨化。",
+    "createdAt": 1798111153787
+  },
+  {
     "id": "card_1798111098298",
     "front": "Yeti",
     "phonetic": "/ˈjɛti/",
