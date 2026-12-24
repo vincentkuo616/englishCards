@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113232239",
+    "front": "Ion",
+    "phonetic": "/ˈaɪ.ɒn/",
+    "partOfSpeech": "n.",
+    "translation": "離子",
+    "example": "A sodium ion has a positive electrical charge.",
+    "exampleTranslation": "一個鈉離子帶有正電荷。",
+    "createdAt": 1798113232239
+  },
+  {
     "id": "card_1798113194198",
     "front": "Paw",
     "phonetic": "/pɔː/",
