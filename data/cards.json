@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111997010",
+    "front": "Peelers",
+    "phonetic": "/ˈpiːləz/",
+    "partOfSpeech": "n.",
+    "translation": "警察（俚語）",
+    "example": "The peelers arrived at the scene within minutes.",
+    "exampleTranslation": "警察在幾分鐘內就趕到了現場。",
+    "createdAt": 1798111997010
+  },
+  {
     "id": "card_1798111947540",
     "front": "Glide",
     "phonetic": "/ɡlaɪd/",
