@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110737840",
+    "front": "Pale",
+    "phonetic": "/peɪl/",
+    "partOfSpeech": "adj.",
+    "translation": "蒼白的，淡的",
+    "example": "She looked pale after hearing the bad news.",
+    "exampleTranslation": "聽到這個壞消息後，她看起來臉色蒼白。",
+    "createdAt": 1798110737840
+  },
+  {
     "id": "card_1798110713370",
     "front": "Weary",
     "phonetic": "/ˈwɪəri/",
