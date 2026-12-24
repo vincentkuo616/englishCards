@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111489567",
+    "front": "Oboe",
+    "phonetic": "/ˈoʊboʊ/",
+    "partOfSpeech": "n.",
+    "translation": "雙簧管",
+    "example": "She plays the oboe in the school orchestra.",
+    "exampleTranslation": "她在學校管弦樂團裡彈奏雙簧管。",
+    "createdAt": 1798111489567
+  },
+  {
     "id": "card_1798111451958",
     "front": "Ilium",
     "phonetic": "/ˈɪliəm/",
