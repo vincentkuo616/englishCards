@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798111382250",
+    "front": "Genre",
+    "phonetic": "/ˈʒɒ̃.rə/",
+    "partOfSpeech": "n.",
+    "translation": "類型，流派",
+    "example": "Science fiction is my favorite literary genre.",
+    "exampleTranslation": "科幻小說是我最喜歡的文學流派。",
+    "createdAt": 1798111382250
+  },
+  {
     "id": "card_1798111359039",
     "front": "Rig",
     "phonetic": "/rɪɡ/",
