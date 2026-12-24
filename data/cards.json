@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113109387",
+    "front": "Peal",
+    "phonetic": "/piːl/",
+    "partOfSpeech": "n., v.",
+    "translation": "鐘聲，鳴聲；大聲發出",
+    "example": "We heard a loud peal of thunder in the distance.",
+    "exampleTranslation": "我們聽到遠處傳來一聲響亮的雷鳴。",
+    "createdAt": 1798113109387
+  },
+  {
     "id": "card_1798113089776",
     "front": "Acid",
     "phonetic": "/ˈæsɪd/",
