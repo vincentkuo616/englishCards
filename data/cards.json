@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109743434",
+    "front": "Pep",
+    "phonetic": "/pɛp/",
+    "partOfSpeech": "n., v.",
+    "translation": "活力，精氣神",
+    "example": "She has a lot of pep and energy in the morning.",
+    "exampleTranslation": "她早晨非常有活力和精氣神。",
+    "createdAt": 1798109743434
+  },
+  {
     "id": "card_1798109704843",
     "front": "Tortilla",
     "phonetic": "/tɔːrˈtiːjə/",
