@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798113401550",
+    "front": "Pesto",
+    "phonetic": "/ˈpɛstoʊ/",
+    "partOfSpeech": "n.",
+    "translation": "義大利青醬",
+    "example": "I love eating pasta with fresh basil pesto.",
+    "exampleTranslation": "我喜歡吃加了新鮮羅勒青醬的義大利麵。",
+    "createdAt": 1798113401550
+  },
+  {
     "id": "card_1798113386399",
     "front": "Wager",
     "phonetic": "/ˈweɪ.dʒɚ/",
