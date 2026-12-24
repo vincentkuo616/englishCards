@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109838209",
+    "front": "Oomph",
+    "phonetic": "/ʊmp/",
+    "partOfSpeech": "n.",
+    "translation": "活力、魄力、魅力",
+    "example": "The new ad campaign has a lot of oomph.",
+    "exampleTranslation": "這個新廣告活動充滿活力。",
+    "createdAt": 1798109838209
+  },
+  {
     "id": "card_1798109817990",
     "front": "Stasis",
     "phonetic": "/ˈsteɪsɪs/",
