@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798110216930",
+    "front": "Thrift",
+    "phonetic": "/θrɪft/",
+    "partOfSpeech": "n.",
+    "translation": "節約，節儉",
+    "example": "Through careful thrift, they managed to save enough money to buy a house.",
+    "exampleTranslation": "透過精打細算的節儉，他們設法存夠了買房子的錢。",
+    "createdAt": 1798110216930
+  },
+  {
     "id": "card_1798110135557",
     "front": "Aghast",
     "phonetic": "/əˈɡæst/",
