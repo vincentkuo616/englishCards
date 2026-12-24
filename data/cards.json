@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798109764219",
+    "front": "Diatribe",
+    "phonetic": "/ˈdaɪətraɪb/",
+    "partOfSpeech": "n.",
+    "translation": "抨擊；指責；長篇猛烈批評",
+    "example": "The politician launched a bitter diatribe against the new tax policy.",
+    "exampleTranslation": "這位政治家對新的稅收政策發起了嚴厲的抨擊。",
+    "createdAt": 1798109764219
+  },
+  {
     "id": "card_1798109743434",
     "front": "Pep",
     "phonetic": "/pɛp/",
