@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798206706456",
+    "front": "Trance",
+    "phonetic": "/træns/",
+    "partOfSpeech": "n.",
+    "translation": "恍惚；催眠狀態",
+    "example": "He stared into the fire, as if in a trance.",
+    "exampleTranslation": "他凝視著火堆，彷彿陷入了恍惚狀態。",
+    "createdAt": 1798206706456
+  },
+  {
     "id": "card_1798206695612",
     "front": "Hypnosis",
     "phonetic": "/hɪpˈnoʊ.sɪs/",
