@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798206695612",
+    "front": "Hypnosis",
+    "phonetic": "/hɪpˈnoʊ.sɪs/",
+    "partOfSpeech": "n.",
+    "translation": "催眠",
+    "example": "The therapist used hypnosis to help him recall the forgotten memory.",
+    "exampleTranslation": "治療師利用催眠來幫助他回憶起被遺忘的記憶。",
+    "createdAt": 1798206695612
+  },
+  {
     "id": "card_1798113962371",
     "front": "Tropics",
     "phonetic": "/ˈtrɒpɪks/",
