@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269727373",
+    "front": "Shaft",
+    "phonetic": "/ʃɑːft/",
+    "partOfSpeech": "n.",
+    "translation": "軸、柄、礦井",
+    "example": "The elevator shaft was dark and deep.",
+    "exampleTranslation": "電梯井又黑又深。",
+    "createdAt": 1798269727373
+  },
+  {
     "id": "card_1798269676886",
     "front": "Haste",
     "phonetic": "/heɪst/",
