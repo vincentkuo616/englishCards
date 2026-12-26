@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269216492",
+    "front": "Adorn",
+    "phonetic": "/əˈdɔːrn/",
+    "partOfSpeech": "v.",
+    "translation": "裝飾",
+    "example": "She used fresh flowers to adorn the living room.",
+    "exampleTranslation": "她用鮮花來裝飾客廳。",
+    "createdAt": 1798269216492
+  },
+  {
     "id": "card_1798269191580",
     "front": "Tailor",
     "phonetic": "/ˈteɪ.lɚ/",
