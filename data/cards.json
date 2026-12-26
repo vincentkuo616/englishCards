@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269861722",
+    "front": "Gong",
+    "phonetic": "/ɡɒŋ/",
+    "partOfSpeech": "n.",
+    "translation": "鑼",
+    "example": "He struck the gong to signal the start of the ceremony.",
+    "exampleTranslation": "他敲響了鑼來標誌儀式的開始。",
+    "createdAt": 1798269861722
+  },
+  {
     "id": "card_1798269842964",
     "front": "Fret",
     "phonetic": "/frɛt/",
