@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269161402",
+    "front": "Torch",
+    "phonetic": "/tɔːtʃ/",
+    "partOfSpeech": "n.",
+    "translation": "火炬，手電筒",
+    "example": "She carried a torch to light the dark path.",
+    "exampleTranslation": "她拿著手電筒照亮黑暗的小徑。",
+    "createdAt": 1798269161402
+  },
+  {
     "id": "card_1798206706456",
     "front": "Trance",
     "phonetic": "/træns/",
