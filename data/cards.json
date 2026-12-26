@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269676886",
+    "front": "Haste",
+    "phonetic": "/heɪst/",
+    "partOfSpeech": "n.",
+    "translation": "匆忙",
+    "example": "He left the house in a haste and forgot his keys.",
+    "exampleTranslation": "他匆忙離開了房子，忘記了鑰匙。",
+    "createdAt": 1798269676886
+  },
+  {
     "id": "card_1798269634397",
     "front": "Aft",
     "phonetic": "/æft/",
