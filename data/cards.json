@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798270040551",
+    "front": "Mace",
+    "phonetic": "/meɪs/",
+    "partOfSpeech": "n.",
+    "translation": "權杖；狼牙棒；梅花；催淚瓦斯",
+    "example": "The ceremonial mace was carried at the front of the procession.",
+    "exampleTranslation": "儀式用的權杖被走在遊行隊伍的最前方。",
+    "createdAt": 1798270040551
+  },
+  {
     "id": "card_1798270004470",
     "front": "Tot",
     "phonetic": "/tɒt/",
