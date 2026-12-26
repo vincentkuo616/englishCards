@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269542543",
+    "front": "Roam",
+    "phonetic": "/roʊm/",
+    "partOfSpeech": "v.",
+    "translation": "漫遊，閑逛",
+    "example": "Wolves roam the forests in search of food.",
+    "exampleTranslation": "狼群在森林中漫步以尋找食物。",
+    "createdAt": 1798269542543
+  },
+  {
     "id": "card_1798269538037",
     "front": "Wander",
     "phonetic": "/ˈwɑːndər/",
