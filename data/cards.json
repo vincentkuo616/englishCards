@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269634397",
+    "front": "Aft",
+    "phonetic": "/æft/",
+    "partOfSpeech": "n., adv.",
+    "translation": "船尾；向船尾",
+    "example": "The lifeboats are stored aft of the main deck.",
+    "exampleTranslation": "救生艇儲存在主甲板的後方。",
+    "createdAt": 1798269634397
+  },
+  {
     "id": "card_1798269603670",
     "front": "Tact",
     "phonetic": "/tækt/",
