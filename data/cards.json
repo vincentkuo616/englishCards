@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269595991",
+    "front": "Finesse",
+    "phonetic": "/fɪˈnɛs/",
+    "partOfSpeech": "n., v.",
+    "translation": "手腕，策略，技巧，巧妙處理",
+    "example": "She handled the delicate situation with great finesse.",
+    "exampleTranslation": "她以高度的技巧處理了這個棘手的局勢。",
+    "createdAt": 1798269595991
+  },
+  {
     "id": "card_1798269542543",
     "front": "Roam",
     "phonetic": "/roʊm/",
