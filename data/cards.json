@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269603670",
+    "front": "Tact",
+    "phonetic": "/tækt/",
+    "partOfSpeech": "n.",
+    "translation": "機智，圓滑，得體",
+    "example": "It requires great tact to handle such a delicate situation.",
+    "exampleTranslation": "處理如此棘手的情況需要極大的機智。",
+    "createdAt": 1798269603670
+  },
+  {
     "id": "card_1798269595991",
     "front": "Finesse",
     "phonetic": "/fɪˈnɛs/",
