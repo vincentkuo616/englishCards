@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269191580",
+    "front": "Tailor",
+    "phonetic": "/ˈteɪ.lɚ/",
+    "partOfSpeech": "n.",
+    "translation": "裁縫",
+    "example": "He went to the tailor to have his suit altered.",
+    "exampleTranslation": "他去找裁縫修改他的西裝。",
+    "createdAt": 1798269191580
+  },
+  {
     "id": "card_1798269161402",
     "front": "Torch",
     "phonetic": "/tɔːtʃ/",
