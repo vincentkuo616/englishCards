@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798270054484",
+    "front": "Gesture",
+    "phonetic": "/ˈdʒɛstʃər/",
+    "partOfSpeech": "n.",
+    "translation": "手勢，姿態",
+    "example": "He made a gesture of greeting with his hand.",
+    "exampleTranslation": "他用手做了一個打招呼的手勢。",
+    "createdAt": 1798270054484
+  },
+  {
     "id": "card_1798270040551",
     "front": "Mace",
     "phonetic": "/meɪs/",
