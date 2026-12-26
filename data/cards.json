@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269284281",
+    "front": "Afield",
+    "phonetic": "/əˈfiːld/",
+    "partOfSpeech": "adv.",
+    "translation": "在遠處，離開原地",
+    "example": "We didn't have to search far afield to find a good restaurant.",
+    "exampleTranslation": "我們不需要到遠處去找一家好的餐廳。",
+    "createdAt": 1798269284281
+  },
+  {
     "id": "card_1798269226321",
     "front": "Nominal",
     "phonetic": "/ˈnɒmɪnəl/",
