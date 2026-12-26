@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269352067",
+    "front": "Aero",
+    "phonetic": "/ˈɛəroʊ/",
+    "partOfSpeech": "adj. / prefix",
+    "translation": "航空的，氣的",
+    "example": "Aero engines require regular maintenance for safety.",
+    "exampleTranslation": "航空引擎需要定期維護以確保安全。",
+    "createdAt": 1798269352067
+  },
+  {
     "id": "card_1798269339988",
     "front": "Foe",
     "phonetic": "/foʊ/",
