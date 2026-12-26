@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269538037",
+    "front": "Wander",
+    "phonetic": "/ˈwɑːndər/",
+    "partOfSpeech": "v.",
+    "translation": "漫遊，閑逛，走失",
+    "example": "We decided to wander through the quiet streets of the old town.",
+    "exampleTranslation": "我們決定在老城安靜的街道上漫步。",
+    "createdAt": 1798269538037
+  },
+  {
     "id": "card_1798269496161",
     "front": "Ark",
     "phonetic": "/ɑːrk/",
