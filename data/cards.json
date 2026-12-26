@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269842964",
+    "front": "Fret",
+    "phonetic": "/frɛt/",
+    "partOfSpeech": "v.",
+    "translation": "煩惱、擔憂",
+    "example": "Don't fret about things you cannot control.",
+    "exampleTranslation": "不要為你無法控制的事情煩惱。",
+    "createdAt": 1798269842964
+  },
+  {
     "id": "card_1798269805916",
     "front": "Aspirant",
     "phonetic": "/ˈæspərənt/",
