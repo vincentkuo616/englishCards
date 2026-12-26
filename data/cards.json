@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269372550",
+    "front": "Inlaid",
+    "phonetic": "/ɪnˈleɪd/",
+    "partOfSpeech": "adj.",
+    "translation": "鑲嵌的",
+    "example": "The wooden box features an inlaid pattern of gold and silver.",
+    "exampleTranslation": "這個木盒飾有金銀相間的鑲嵌圖案。",
+    "createdAt": 1798269372550
+  },
+  {
     "id": "card_1798269352067",
     "front": "Aero",
     "phonetic": "/ˈɛəroʊ/",
