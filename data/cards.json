@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269226321",
+    "front": "Nominal",
+    "phonetic": "/ˈnɒmɪnəl/",
+    "partOfSpeech": "adj.",
+    "translation": "名義上的；微不足道的",
+    "example": "He remains the nominal head of the company, but the board makes all the decisions.",
+    "exampleTranslation": "他依然是公司的名義負責人，但所有決策都由董事會做出。",
+    "createdAt": 1798269226321
+  },
+  {
     "id": "card_1798269216492",
     "front": "Adorn",
     "phonetic": "/əˈdɔːrn/",
