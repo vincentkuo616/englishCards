@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269758504",
+    "front": "Homage",
+    "phonetic": "/ˈhɒmɪdʒ/",
+    "partOfSpeech": "n.",
+    "translation": "敬意，致敬",
+    "example": "The film is a heartfelt homage to the classic noir movies of the 1940s.",
+    "exampleTranslation": "這部電影是對1940年代經典黑色電影的真誠致敬。",
+    "createdAt": 1798269758504
+  },
+  {
     "id": "card_1798269727373",
     "front": "Shaft",
     "phonetic": "/ʃɑːft/",
