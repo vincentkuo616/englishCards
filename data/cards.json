@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269487954",
+    "front": "Trod",
+    "phonetic": "/trɒd/",
+    "partOfSpeech": "v.",
+    "translation": "踩，踏（tread的過去式與過去分詞）",
+    "example": "He trod on a snake while walking in the grass.",
+    "exampleTranslation": "他在草地裡散步時踩到了一條蛇。",
+    "createdAt": 1798269487954
+  },
+  {
     "id": "card_1798269372550",
     "front": "Inlaid",
     "phonetic": "/ɪnˈleɪd/",
