@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798270004470",
+    "front": "Tot",
+    "phonetic": "/tɒt/",
+    "partOfSpeech": "n.",
+    "translation": "幼兒",
+    "example": "The little tot took his first steps.",
+    "exampleTranslation": "那個小幼兒邁出了他的第一步。",
+    "createdAt": 1798270004470
+  },
+  {
     "id": "card_1798269983440",
     "front": "Gear",
     "phonetic": "/ɡɪər/",
