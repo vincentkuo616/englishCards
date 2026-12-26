@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269298001",
+    "front": "Vellum",
+    "phonetic": "/ˈvɛləm/",
+    "partOfSpeech": "n.",
+    "translation": "羊皮紙，犢皮紙",
+    "example": "The ancient manuscript was carefully preserved on fine vellum.",
+    "exampleTranslation": "這份古代手稿被小心翼翼地保存精美的羊皮紙上。",
+    "createdAt": 1798269298001
+  },
+  {
     "id": "card_1798269284281",
     "front": "Afield",
     "phonetic": "/əˈfiːld/",
