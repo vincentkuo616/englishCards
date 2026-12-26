@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269935497",
+    "front": "Ethnic",
+    "phonetic": "/ˈɛθnɪk/",
+    "partOfSpeech": "adj.",
+    "translation": "種族的、民族的",
+    "example": "The festival celebrates the city's diverse ethnic communities.",
+    "exampleTranslation": "這個節日慶祝該市多元的種族社群。",
+    "createdAt": 1798269935497
+  },
+  {
     "id": "card_1798269861722",
     "front": "Gong",
     "phonetic": "/ɡɒŋ/",
