@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269787586",
+    "front": "Eon",
+    "phonetic": "/ˈiː.ɒn/",
+    "partOfSpeech": "n.",
+    "translation": "永世，億萬年",
+    "example": "It feels like an eon since we last met.",
+    "exampleTranslation": "感覺我們好像已經好久沒見面了。",
+    "createdAt": 1798269787586
+  },
+  {
     "id": "card_1798269758504",
     "front": "Homage",
     "phonetic": "/ˈhɒmɪdʒ/",
