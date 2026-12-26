@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269496161",
+    "front": "Ark",
+    "phonetic": "/ɑːrk/",
+    "partOfSpeech": "n.",
+    "translation": "方舟；拱形",
+    "example": "Noah built an ark to save his family and the animals.",
+    "exampleTranslation": "挪亞建造了一艘方舟來拯救他的家人和動物。",
+    "createdAt": 1798269496161
+  },
+  {
     "id": "card_1798269487954",
     "front": "Trod",
     "phonetic": "/trɒd/",
