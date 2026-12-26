@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269339988",
+    "front": "Foe",
+    "phonetic": "/foʊ/",
+    "partOfSpeech": "n.",
+    "translation": "敵人",
+    "example": "They went from being fierce foes to close friends.",
+    "exampleTranslation": "他們從激烈的敵人變成了親密的朋友。",
+    "createdAt": 1798269339988
+  },
+  {
     "id": "card_1798269298001",
     "front": "Vellum",
     "phonetic": "/ˈvɛləm/",
