@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798269805916",
+    "front": "Aspirant",
+    "phonetic": "/ˈæspərənt/",
+    "partOfSpeech": "n.",
+    "translation": "有抱負者，追求者",
+    "example": "She is an aspirant for the leadership position.",
+    "exampleTranslation": "她是領導職位的競逐者。",
+    "createdAt": 1798269805916
+  },
+  {
     "id": "card_1798269787586",
     "front": "Eon",
     "phonetic": "/ˈiː.ɒn/",
