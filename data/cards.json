@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765764906",
+    "front": "Stag",
+    "phonetic": "/stæɡ/",
+    "partOfSpeech": "n.",
+    "translation": "雄鹿",
+    "example": "We spotted a majestic stag standing at the edge of the forest.",
+    "exampleTranslation": "我們在森林邊緣發現了一隻雄偉的雄鹿。",
+    "createdAt": 1798765764906
+  },
+  {
     "id": "card_1798765738283",
     "front": "Damp",
     "phonetic": "/dæmp/",
