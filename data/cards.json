@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764798534",
+    "front": "Ram",
+    "phonetic": "/ræm/",
+    "partOfSpeech": "n., v.",
+    "translation": "公羊；撞擊",
+    "example": "The angry ram lowered its horns and charged.",
+    "exampleTranslation": "那隻生氣的公羊低下頭角衝了過去。",
+    "createdAt": 1798764798534
+  },
+  {
     "id": "card_1798764784851",
     "front": "Avatar",
     "phonetic": "/ˈævəˌtɑːr/",
