@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764601836",
+    "front": "Rodeo",
+    "phonetic": "/ˈroʊdi.oʊ/",
+    "partOfSpeech": "n.",
+    "translation": "牛仔競技；圈a",
+    "example": "He participated in the bull-riding event at the local rodeo.",
+    "exampleTranslation": "他參加了當地牛仔競技的騎公牛項目。",
+    "createdAt": 1798764601836
+  },
+  {
     "id": "card_1798764586975",
     "front": "Infrared",
     "phonetic": "/ˈɪnfrəˌrɛd/",
