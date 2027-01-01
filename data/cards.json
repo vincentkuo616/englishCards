@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764784851",
+    "front": "Avatar",
+    "phonetic": "/ˈævəˌtɑːr/",
+    "partOfSpeech": "n.",
+    "translation": "虛擬替身；化身",
+    "example": "He chose a blue dragon as his online avatar in the video game.",
+    "exampleTranslation": "他在電玩遊戲中選擇了一隻藍龍作為他的線上虛擬替身。",
+    "createdAt": 1798764784851
+  },
+  {
     "id": "card_1798764714973",
     "front": "Loaf",
     "phonetic": "/loʊf/",
