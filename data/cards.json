@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764281328",
+    "front": "phobia",
+    "phonetic": "/ˈfoʊbiə/",
+    "partOfSpeech": "n.",
+    "translation": "恐懼症",
+    "example": "He has a severe phobia of spiders.",
+    "exampleTranslation": "他有嚴重的蜘蛛恐懼症。",
+    "createdAt": 1798764281328
+  },
+  {
     "id": "card_1798270054484",
     "front": "Gesture",
     "phonetic": "/ˈdʒɛstʃər/",
