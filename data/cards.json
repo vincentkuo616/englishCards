@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765680526",
+    "front": "Rod",
+    "phonetic": "/rɒd/",
+    "partOfSpeech": "n.",
+    "translation": "桿，竿",
+    "example": "He used a fishing rod to catch a big fish.",
+    "exampleTranslation": "他用釣竿釣了一條大魚。",
+    "createdAt": 1798765680526
+  },
+  {
     "id": "card_1798765672952",
     "front": "Rag",
     "phonetic": "/ræɡ/",
