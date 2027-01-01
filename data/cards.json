@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764652089",
+    "front": "Easel",
+    "phonetic": "/ˈiːzəl/",
+    "partOfSpeech": "n.",
+    "translation": "畫架",
+    "example": "The artist placed a blank canvas on the easel.",
+    "exampleTranslation": "藝術家將一塊空白畫布放在畫架上。",
+    "createdAt": 1798764652089
+  },
+  {
     "id": "card_1798764630338",
     "front": "Err",
     "phonetic": "/ɜːr/",
