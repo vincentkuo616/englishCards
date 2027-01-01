@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764814506",
+    "front": "Wellness",
+    "phonetic": "/ˈwɛlnɪs/",
+    "partOfSpeech": "n.",
+    "translation": "健康， wellness",
+    "example": "Regular exercise and a balanced diet are essential for overall wellness.",
+    "exampleTranslation": "規律運動和均衡飲食對整體健康至關重要。",
+    "createdAt": 1798764814506
+  },
+  {
     "id": "card_1798764798534",
     "front": "Ram",
     "phonetic": "/ræm/",
