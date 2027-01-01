@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765294254",
+    "front": "Tenet",
+    "phonetic": "/ˈtɛnɪt/",
+    "partOfSpeech": "n.",
+    "translation": "信條、原則",
+    "example": "A core tenet of our company is honesty.",
+    "exampleTranslation": "我們公司的一個核心信條是誠信。",
+    "createdAt": 1798765294254
+  },
+  {
     "id": "card_1798765277882",
     "front": "Orator",
     "phonetic": "/ˈɔːrətər/",
