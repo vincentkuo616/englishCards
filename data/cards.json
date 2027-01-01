@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764971435",
+    "front": "Carpet",
+    "phonetic": "/ˈkɑːr.pɪt/",
+    "partOfSpeech": "n.",
+    "translation": "地毯",
+    "example": "They bought a new red carpet for the living room.",
+    "exampleTranslation": "他們為客廳買了一張新的紅地毯。",
+    "createdAt": 1798764971435
+  },
+  {
     "id": "card_1798764960434",
     "front": "Broad",
     "phonetic": "/brɔːd/",
