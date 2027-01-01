@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764310893",
+    "front": "Adorn",
+    "phonetic": "/əˈdɔːrn/",
+    "partOfSpeech": "v.",
+    "translation": "裝飾，佩戴",
+    "example": "Fresh flowers were used to adorn the wedding venue.",
+    "exampleTranslation": "鮮花被用來裝飾婚禮場地。",
+    "createdAt": 1798764310893
+  },
+  {
     "id": "card_1798764281328",
     "front": "phobia",
     "phonetic": "/ˈfoʊbiə/",
