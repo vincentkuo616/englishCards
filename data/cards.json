@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765314961",
+    "front": "Dogma",
+    "phonetic": "/ˈdɔːɡ.mə/",
+    "partOfSpeech": "n.",
+    "translation": "教條",
+    "example": "He questioned the political dogma of his time.",
+    "exampleTranslation": "他質疑他那個時代的政治教條。",
+    "createdAt": 1798765314961
+  },
+  {
     "id": "card_1798765294254",
     "front": "Tenet",
     "phonetic": "/ˈtɛnɪt/",
