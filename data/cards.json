@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798766033397",
+    "front": "Nab",
+    "phonetic": "/næb/",
+    "partOfSpeech": "v.",
+    "translation": "逮捕，抓住",
+    "example": "The police managed to nab the thief.",
+    "exampleTranslation": "警察設法抓住了那個小偷。",
+    "createdAt": 1798766033397
+  },
+  {
     "id": "card_1798766025658",
     "front": "Overt",
     "phonetic": "/oʊˈvɜːrt/",
