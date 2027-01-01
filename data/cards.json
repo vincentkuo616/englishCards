@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764362363",
+    "front": "Pantry",
+    "phonetic": "/ˈpæntri/",
+    "partOfSpeech": "n.",
+    "translation": "食品室；餐具室",
+    "example": "She kept extra canned goods and snacks in the pantry.",
+    "exampleTranslation": "她在食品室裡存放了額外的罐頭食品和零食。",
+    "createdAt": 1798764362363
+  },
+  {
     "id": "card_1798764347246",
     "front": "Larder",
     "phonetic": "/ˈlɑːrdər/",
