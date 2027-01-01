@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765610911",
+    "front": "Moniker",
+    "phonetic": "/ˈmɒnɪkər/",
+    "partOfSpeech": "n.",
+    "translation": "綽號、名字",
+    "example": "He goes by the moniker 'The Boss'.",
+    "exampleTranslation": "他大家都叫他「老闆」。",
+    "createdAt": 1798765610911
+  },
+  {
     "id": "card_1798765591434",
     "front": "Kneecaps",
     "phonetic": "/ˈniː.kæps/",
