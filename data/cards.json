@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765043156",
+    "front": "Anode",
+    "phonetic": "/ˈæn.oʊd/",
+    "partOfSpeech": "n.",
+    "translation": "陽極",
+    "example": "The battery's anode releases electrons during the discharge process.",
+    "exampleTranslation": "電池的陽極在放電過程中會釋放電子。",
+    "createdAt": 1798765043156
+  },
+  {
     "id": "card_1798765000059",
     "front": "Mesa",
     "phonetic": "/ˈmeɪ.sə/",
