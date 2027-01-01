@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764321992",
+    "front": "Resign",
+    "phonetic": "/rɪˈzaɪn/",
+    "partOfSpeech": "v.",
+    "translation": "辭職",
+    "example": "She decided to resign after five years at the company.",
+    "exampleTranslation": "她在公司工作了五年後決定辭職。",
+    "createdAt": 1798764321992
+  },
+  {
     "id": "card_1798764310893",
     "front": "Adorn",
     "phonetic": "/əˈdɔːrn/",
