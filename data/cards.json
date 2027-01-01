@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765395116",
+    "front": "Kin",
+    "phonetic": "/kɪn/",
+    "partOfSpeech": "n.",
+    "translation": "親屬，家屬",
+    "example": "He wanted to spend the holidays with his next of kin.",
+    "exampleTranslation": "他想和他的近親一起度過假期。",
+    "createdAt": 1798765395116
+  },
+  {
     "id": "card_1798765384992",
     "front": "Mash",
     "phonetic": "/mæʃ/",
