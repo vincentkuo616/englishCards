@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798766079796",
+    "front": "Femur",
+    "phonetic": "/ˈfiː.mɚ/",
+    "partOfSpeech": "n.",
+    "translation": "股骨，大腿骨",
+    "example": "He broke his femur in a skiing accident.",
+    "exampleTranslation": "他在一次滑雪事故中摔断了股骨。",
+    "createdAt": 1798766079796
+  },
+  {
     "id": "card_1798766065419",
     "front": "Tuna",
     "phonetic": "/ˈtuː.nə/",
