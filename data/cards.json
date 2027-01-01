@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764434235",
+    "front": "Mount",
+    "phonetic": "/maʊnt/",
+    "partOfSpeech": "v., n.",
+    "translation": "登上一、安裝、山峰",
+    "example": "He had to mount the horse carefully.",
+    "exampleTranslation": "他必須小心翼翼地騎上馬。",
+    "createdAt": 1798764434235
+  },
+  {
     "id": "card_1798764423438",
     "front": "Pawn",
     "phonetic": "/pɔːn/",
