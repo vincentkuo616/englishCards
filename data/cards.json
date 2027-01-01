@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765240543",
+    "front": "Wasp",
+    "phonetic": "/wɒsp/",
+    "partOfSpeech": "n.",
+    "translation": "黃蜂",
+    "example": "A wasp landed on the picnic table.",
+    "exampleTranslation": "一隻黃蜂停在了野餐桌上。",
+    "createdAt": 1798765240543
+  },
+  {
     "id": "card_1798765226475",
     "front": "Nori",
     "phonetic": "/ˈnɔːri/",
