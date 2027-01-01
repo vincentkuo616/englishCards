@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764679082",
+    "front": "Eke",
+    "phonetic": "/iːk/",
+    "partOfSpeech": "v.",
+    "translation": "勉強維持，艱難湊合",
+    "example": "He has to work two jobs to eke out a living.",
+    "exampleTranslation": "他必須打兩份工才能勉強維持生計。",
+    "createdAt": 1798764679082
+  },
+  {
     "id": "card_1798764665738",
     "front": "Blade",
     "phonetic": "/bleɪd/",
