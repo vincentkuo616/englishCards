@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765000059",
+    "front": "Mesa",
+    "phonetic": "/ˈmeɪ.sə/",
+    "partOfSpeech": "n.",
+    "translation": "台地，方山",
+    "example": "The travelers admired the striking mesa rising above the desert floor.",
+    "exampleTranslation": "旅行者們讚嘆著從沙漠平原上拔地而起的顯著台地。",
+    "createdAt": 1798765000059
+  },
+  {
     "id": "card_1798764971435",
     "front": "Carpet",
     "phonetic": "/ˈkɑːr.pɪt/",
