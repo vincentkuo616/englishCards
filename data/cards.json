@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765857994",
+    "front": "Yak",
+    "phonetic": "/jæk/",
+    "partOfSpeech": "n.",
+    "translation": "氂牛",
+    "example": "We saw a herd of yaks grazing in the mountains.",
+    "exampleTranslation": "我們看到一群氂牛在山裡吃草。",
+    "createdAt": 1798765857994
+  },
+  {
     "id": "card_1798765846215",
     "front": "Vain",
     "phonetic": "/veɪn/",
