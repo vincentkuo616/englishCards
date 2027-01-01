@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798766047950",
+    "front": "Burr",
+    "phonetic": "/bɜːr/",
+    "partOfSpeech": "n.",
+    "translation": "毛邊；刺果；喉音；捲舌音",
+    "example": "He used a file to remove the sharp burr from the metal edge.",
+    "exampleTranslation": "他用銼刀去除金屬邊緣上的尖銳毛邊。",
+    "createdAt": 1798766047950
+  },
+  {
     "id": "card_1798766033397",
     "front": "Nab",
     "phonetic": "/næb/",
