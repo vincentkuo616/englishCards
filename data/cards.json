@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765277882",
+    "front": "Orator",
+    "phonetic": "/ˈɔːrətər/",
+    "partOfSpeech": "n.",
+    "translation": "演說家",
+    "example": "He is a gifted orator who can captivate any audience.",
+    "exampleTranslation": "他是一位才華橫溢的演說家，能吸引任何聽眾。",
+    "createdAt": 1798765277882
+  },
+  {
     "id": "card_1798765267465",
     "front": "Scarab",
     "phonetic": "/ˈskær.əb/",
