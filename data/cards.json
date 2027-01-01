@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765813037",
+    "front": "Domino",
+    "phonetic": "/ˈdɒmɪnoʊ/",
+    "partOfSpeech": "n.",
+    "translation": "骨牌",
+    "example": "The falling of one domino can trigger a chain reaction.",
+    "exampleTranslation": "倒下一張骨牌可能會引發連鎖反應。",
+    "createdAt": 1798765813037
+  },
+  {
     "id": "card_1798765764906",
     "front": "Stag",
     "phonetic": "/stæɡ/",
