@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765424261",
+    "front": "Tiara",
+    "phonetic": "/tiˈɑːrə/",
+    "partOfSpeech": "n.",
+    "translation": "王冠，冕",
+    "example": "The princess wore a sparkling tiara on her wedding day.",
+    "exampleTranslation": "公主在結婚當天戴著一頂閃閃發光的王冠。",
+    "createdAt": 1798765424261
+  },
+  {
     "id": "card_1798765415817",
     "front": "Dicta",
     "phonetic": "/ˈdɪktə/",
