@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765356016",
+    "front": "Chordophone",
+    "phonetic": "/ˈkɔːrdəfoʊn/",
+    "partOfSpeech": "n.",
+    "translation": "弦樂器",
+    "example": "The violin and the guitar are both classified as chordophones.",
+    "exampleTranslation": "小提琴和吉他都被歸類為弦樂器。",
+    "createdAt": 1798765356016
+  },
+  {
     "id": "card_1798765336610",
     "front": "Lute",
     "phonetic": "/luːt/",
