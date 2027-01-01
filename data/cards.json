@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764423438",
+    "front": "Pawn",
+    "phonetic": "/pɔːn/",
+    "partOfSpeech": "n.",
+    "translation": "當頭；棋子；典當物",
+    "example": "He had to pawn his watch to pay the rent.",
+    "exampleTranslation": "他不得不把表典當掉來付房租。",
+    "createdAt": 1798764423438
+  },
+  {
     "id": "card_1798764413111",
     "front": "Attic",
     "phonetic": "/ˈætɪk/",
