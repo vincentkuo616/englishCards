@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765456390",
+    "front": "Outline",
+    "phonetic": "/ˈaʊt.laɪn/",
+    "partOfSpeech": "n., v.",
+    "translation": "大綱，輪廓",
+    "example": "She wrote an outline before starting her essay.",
+    "exampleTranslation": "她在開始寫文章之前先寫了一個大綱。",
+    "createdAt": 1798765456390
+  },
+  {
     "id": "card_1798765450943",
     "front": "Synopsis",
     "phonetic": "/ˈsɪnəpsɪs/",
