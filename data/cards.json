@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765949848",
+    "front": "Rebus",
+    "phonetic": "/ˈriːbəs/",
+    "partOfSpeech": "n.",
+    "translation": "字謎；圖畫謎",
+    "example": "The puzzle in the magazine was a rebus that represented a famous movie title.",
+    "exampleTranslation": "雜誌裡的謎題是一個代表著名電影名稱的字謎。",
+    "createdAt": 1798765949848
+  },
+  {
     "id": "card_1798765929062",
     "front": "Orb",
     "phonetic": "/ɔːrb/",
