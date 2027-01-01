@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764918013",
+    "front": "Tangled",
+    "phonetic": "/ˈtæŋɡəld/",
+    "partOfSpeech": "adj.",
+    "translation": "糾結的，混亂的",
+    "example": "My headphone cords always get tangled in my pocket.",
+    "exampleTranslation": "我的耳機線放在口袋裡總是會糾結在一起。",
+    "createdAt": 1798764918013
+  },
+  {
     "id": "card_1798764895509",
     "front": "Vie",
     "phonetic": "/vaɪ/",
