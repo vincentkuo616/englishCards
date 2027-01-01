@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765450943",
+    "front": "Synopsis",
+    "phonetic": "/ˈsɪnəpsɪs/",
+    "partOfSpeech": "n.",
+    "translation": "概要，大綱",
+    "example": "The teacher gave us a brief synopsis of the novel before we started reading it.",
+    "exampleTranslation": "在我們開始閱讀這部小說之前，老師給了我們一份簡短的內容大綱。",
+    "createdAt": 1798765450943
+  },
+  {
     "id": "card_1798765424261",
     "front": "Tiara",
     "phonetic": "/tiˈɑːrə/",
