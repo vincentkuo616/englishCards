@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765672952",
+    "front": "Rag",
+    "phonetic": "/ræɡ/",
+    "partOfSpeech": "n.",
+    "translation": "破布，碎布",
+    "example": "He wiped the table with an old rag.",
+    "exampleTranslation": "他用一块旧破布擦了桌子。",
+    "createdAt": 1798765672952
+  },
+  {
     "id": "card_1798765661165",
     "front": "Reform",
     "phonetic": "/rɪˈfɔːrm/",
