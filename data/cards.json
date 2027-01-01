@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765156840",
+    "front": "Lass",
+    "phonetic": "/læs/",
+    "partOfSpeech": "n.",
+    "translation": "姑娘，少女",
+    "example": "The young lass smiled and waved goodbye.",
+    "exampleTranslation": "那个年轻姑娘微笑着挥手道别。",
+    "createdAt": 1798765156840
+  },
+  {
     "id": "card_1798765116466",
     "front": "Trap",
     "phonetic": "/træp/",
