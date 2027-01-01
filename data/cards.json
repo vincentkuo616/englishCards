@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764665738",
+    "front": "Blade",
+    "phonetic": "/bleɪd/",
+    "partOfSpeech": "n.",
+    "translation": "刀片",
+    "example": "He carefully replaced the dull blade in the utility knife.",
+    "exampleTranslation": "他小心翼翼地更換了美工刀裡變鈍的刀片。",
+    "createdAt": 1798764665738
+  },
+  {
     "id": "card_1798764652089",
     "front": "Easel",
     "phonetic": "/ˈiːzəl/",
