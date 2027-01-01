@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764413111",
+    "front": "Attic",
+    "phonetic": "/ˈætɪk/",
+    "partOfSpeech": "n.",
+    "translation": "閣樓",
+    "example": "We store our old books and furniture in the attic.",
+    "exampleTranslation": "我們把舊書和舊家具存放在閣樓裡。",
+    "createdAt": 1798764413111
+  },
+  {
     "id": "card_1798764404598",
     "front": "Infringe",
     "phonetic": "/ɪnˈfrɪndʒ/",
