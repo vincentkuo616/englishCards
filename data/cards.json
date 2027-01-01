@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765381207",
+    "front": "Puree",
+    "phonetic": "/pjʊˈreɪ/",
+    "partOfSpeech": "n., v.",
+    "translation": "果泥，菜泥；把...做成泥",
+    "example": "She made a smooth vegetable puree for the baby.",
+    "exampleTranslation": "她为宝宝做了一碗细腻的蔬菜泥。",
+    "createdAt": 1798765381207
+  },
+  {
     "id": "card_1798765356016",
     "front": "Chordophone",
     "phonetic": "/ˈkɔːrdəfoʊn/",
