@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764630338",
+    "front": "Err",
+    "phonetic": "/ɜːr/",
+    "partOfSpeech": "v.",
+    "translation": "犯錯誤，出差錯",
+    "example": "To err is human; to forgive, divine.",
+    "exampleTranslation": "人非聖賢，孰能無過；寬恕乃神聖之舉。",
+    "createdAt": 1798764630338
+  },
+  {
     "id": "card_1798764601836",
     "front": "Rodeo",
     "phonetic": "/ˈroʊdi.oʊ/",
