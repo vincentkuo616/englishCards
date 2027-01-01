@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764937389",
+    "front": "Shred",
+    "phonetic": "/ʃrɛd/",
+    "partOfSpeech": "v., n.",
+    "translation": "切碎；撕碎",
+    "example": "He decided to shred the confidential documents before throwing them away.",
+    "exampleTranslation": "他決定在扔掉機密文件之前把它們碎掉。",
+    "createdAt": 1798764937389
+  },
+  {
     "id": "card_1798764927054",
     "front": "Taut",
     "phonetic": "/tɔːt/",
