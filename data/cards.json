@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764586975",
+    "front": "Infrared",
+    "phonetic": "/ˈɪnfrəˌrɛd/",
+    "partOfSpeech": "adj.",
+    "translation": "紅外的",
+    "example": "The remote control uses infrared signals to communicate with the TV.",
+    "exampleTranslation": "遙控器使用紅外線訊號與電視溝通。",
+    "createdAt": 1798764586975
+  },
+  {
     "id": "card_1798764561677",
     "front": "Intern",
     "phonetic": "/ˈɪntɜːrn/",
