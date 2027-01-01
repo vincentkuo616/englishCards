@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764486630",
+    "front": "Exclusive",
+    "phonetic": "/ɪkˈskluːsɪv/",
+    "partOfSpeech": "adj.",
+    "translation": "獨家的、排外的",
+    "example": "The magazine published an exclusive interview with the famous actor.",
+    "exampleTranslation": "這家雜誌刊登了與該著名演員的獨家專訪。",
+    "createdAt": 1798764486630
+  },
+  {
     "id": "card_1798764446123",
     "front": "Torrid",
     "phonetic": "/ˈtɔːrɪd/",
