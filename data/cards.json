@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765634652",
+    "front": "Slot",
+    "phonetic": "/slɒt/",
+    "partOfSpeech": "n.",
+    "translation": "狹長的孔；縫隙；時段",
+    "example": "Please insert the coin into the slot.",
+    "exampleTranslation": "請將硬幣投入投幣口中。",
+    "createdAt": 1798765634652
+  },
+  {
     "id": "card_1798765610911",
     "front": "Moniker",
     "phonetic": "/ˈmɒnɪkər/",
