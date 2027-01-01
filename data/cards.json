@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764561677",
+    "front": "Intern",
+    "phonetic": "/ˈɪntɜːrn/",
+    "partOfSpeech": "n.",
+    "translation": "實習生",
+    "example": "She is working as a marketing intern this summer.",
+    "exampleTranslation": "她今年夏天在擔任行銷實習生。",
+    "createdAt": 1798764561677
+  },
+  {
     "id": "card_1798764546419",
     "front": "Drift",
     "phonetic": "/drɪft/",
