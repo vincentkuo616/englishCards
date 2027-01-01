@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765728000",
+    "front": "Apron",
+    "phonetic": "/ˈeɪ.prən/",
+    "partOfSpeech": "n.",
+    "translation": "圍裙",
+    "example": "She tied her apron and started baking cookies in the kitchen.",
+    "exampleTranslation": "她繫上圍裙，開始在廚房裡烤餅乾。",
+    "createdAt": 1798765728000
+  },
+  {
     "id": "card_1798765680526",
     "front": "Rod",
     "phonetic": "/rɒd/",
