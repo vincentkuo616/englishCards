@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764446123",
+    "front": "Torrid",
+    "phonetic": "/ˈtɔːrɪd/",
+    "partOfSpeech": "adj.",
+    "translation": "酷熱的，熱烈的",
+    "example": "They had a torrid romance during the summer.",
+    "exampleTranslation": "他們在夏天展開了一場熱烈的戀情。",
+    "createdAt": 1798764446123
+  },
+  {
     "id": "card_1798764434235",
     "front": "Mount",
     "phonetic": "/maʊnt/",
