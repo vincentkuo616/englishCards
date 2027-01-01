@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765591434",
+    "front": "Kneecaps",
+    "phonetic": "/ˈniː.kæps/",
+    "partOfSpeech": "n.",
+    "translation": "膝蓋",
+    "example": "He scraped his kneecaps when he fell off his bicycle.",
+    "exampleTranslation": "他從腳踏車上摔下來時擦傷了膝蓋。",
+    "createdAt": 1798765591434
+  },
+  {
     "id": "card_1798765577713",
     "front": "Ego",
     "phonetic": "/ˈiː.ɡoʊ/",
