@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765217056",
+    "front": "Italics",
+    "phonetic": "/ɪˈtæl.ɪks/",
+    "partOfSpeech": "n.",
+    "translation": "斜體字",
+    "example": "Please write the book title in italics.",
+    "exampleTranslation": "請用斜體字書寫書名。",
+    "createdAt": 1798765217056
+  },
+  {
     "id": "card_1798765156840",
     "front": "Lass",
     "phonetic": "/læs/",
