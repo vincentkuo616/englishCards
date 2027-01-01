@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765092532",
+    "front": "Fabulous",
+    "phonetic": "/ˈfæbjʊləs/",
+    "partOfSpeech": "adj.",
+    "translation": "極好的；美妙的",
+    "example": "We had a fabulous time at the party last night.",
+    "exampleTranslation": "我們昨晚在派對上玩得非常開心。",
+    "createdAt": 1798765092532
+  },
+  {
     "id": "card_1798765082599",
     "front": "Stitch",
     "phonetic": "/stɪtʃ/",
