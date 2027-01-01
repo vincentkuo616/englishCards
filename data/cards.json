@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764347246",
+    "front": "Larder",
+    "phonetic": "/ˈlɑːrdər/",
+    "partOfSpeech": "n.",
+    "translation": "食品室，儲藏室",
+    "example": "The larder was well-stocked with fresh vegetables and canned goods.",
+    "exampleTranslation": "食品室裡儲備了豐富的新鮮蔬菜和罐頭食品。",
+    "createdAt": 1798764347246
+  },
+  {
     "id": "card_1798764321992",
     "front": "Resign",
     "phonetic": "/rɪˈzaɪn/",
