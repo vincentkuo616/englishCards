@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765979949",
+    "front": "Nun",
+    "phonetic": "/nʌn/",
+    "partOfSpeech": "n.",
+    "translation": "修女，尼姑",
+    "example": "She decided to dedicate her life to God and became a nun.",
+    "exampleTranslation": "她決定將一生奉獻給上帝，成為一名修女。",
+    "createdAt": 1798765979949
+  },
+  {
     "id": "card_1798765949848",
     "front": "Rebus",
     "phonetic": "/ˈriːbəs/",
