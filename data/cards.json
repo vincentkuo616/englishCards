@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765738283",
+    "front": "Damp",
+    "phonetic": "/dæmp/",
+    "partOfSpeech": "adj.",
+    "translation": "潮濕的",
+    "example": "The grass is still damp from the morning dew.",
+    "exampleTranslation": "草地仍然被早晨的露水弄得濕漉漉的。",
+    "createdAt": 1798765738283
+  },
+  {
     "id": "card_1798765728000",
     "front": "Apron",
     "phonetic": "/ˈeɪ.prən/",
