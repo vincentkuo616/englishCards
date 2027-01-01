@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765577713",
+    "front": "Ego",
+    "phonetic": "/ˈiː.ɡoʊ/",
+    "partOfSpeech": "n.",
+    "translation": "自我；自尊",
+    "example": "His huge ego prevented him from admitting his mistakes.",
+    "exampleTranslation": "他巨大的自尊心使他無法承認自己的錯誤。",
+    "createdAt": 1798765577713
+  },
+  {
     "id": "card_1798765549334",
     "front": "Kimono",
     "phonetic": "/kɪˈmoʊ.noʊ/",
