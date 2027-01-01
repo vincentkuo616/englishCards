@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765073382",
+    "front": "Sew",
+    "phonetic": "/soʊ/",
+    "partOfSpeech": "v.",
+    "translation": "縫紉",
+    "example": "She wants to learn how to sew her own clothes.",
+    "exampleTranslation": "她想學會自己縫製衣服。",
+    "createdAt": 1798765073382
+  },
+  {
     "id": "card_1798765052826",
     "front": "Cathode",
     "phonetic": "/ˈkæθoʊd/",
