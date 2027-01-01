@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764404598",
+    "front": "Infringe",
+    "phonetic": "/ɪnˈfrɪndʒ/",
+    "partOfSpeech": "v.",
+    "translation": "侵犯、違反",
+    "example": "Do not infringe on the copyright of others.",
+    "exampleTranslation": "不要侵犯他人的版權。",
+    "createdAt": 1798764404598
+  },
+  {
     "id": "card_1798764362363",
     "front": "Pantry",
     "phonetic": "/ˈpæntri/",
