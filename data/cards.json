@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764714973",
+    "front": "Loaf",
+    "phonetic": "/loʊf/",
+    "partOfSpeech": "n.",
+    "translation": "條，一個麵包",
+    "example": "He bought a fresh loaf of bread from the bakery.",
+    "exampleTranslation": "他從麵包店買了一條新鮮的麵包。",
+    "createdAt": 1798764714973
+  },
+  {
     "id": "card_1798764679082",
     "front": "Eke",
     "phonetic": "/iːk/",
