@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765267465",
+    "front": "Scarab",
+    "phonetic": "/ˈskær.əb/",
+    "partOfSpeech": "n.",
+    "translation": "聖甲蟲，金龜子",
+    "example": "Ancient Egyptians carved sacred scarabs out of stone and precious gems.",
+    "exampleTranslation": "古埃及人用石頭和寶石雕刻神聖的聖甲蟲。",
+    "createdAt": 1798765267465
+  },
+  {
     "id": "card_1798765240543",
     "front": "Wasp",
     "phonetic": "/wɒsp/",
