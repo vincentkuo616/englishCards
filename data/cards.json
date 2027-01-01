@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765082599",
+    "front": "Stitch",
+    "phonetic": "/stɪtʃ/",
+    "partOfSpeech": "n., v.",
+    "translation": "縫線，針法，縫紉",
+    "example": "She learned how to fix the torn jacket with a few simple stitches.",
+    "exampleTranslation": "她學會了如何用幾針簡單的縫線修補破損的夾克。",
+    "createdAt": 1798765082599
+  },
+  {
     "id": "card_1798765073382",
     "front": "Sew",
     "phonetic": "/soʊ/",
