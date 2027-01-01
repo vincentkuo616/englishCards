@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765661165",
+    "front": "Reform",
+    "phonetic": "/rɪˈfɔːrm/",
+    "partOfSpeech": "v., n.",
+    "translation": "改革、改良",
+    "example": "The government plans to reform the healthcare system.",
+    "exampleTranslation": "政府計劃改革醫療保健體系。",
+    "createdAt": 1798765661165
+  },
+  {
     "id": "card_1798765634652",
     "front": "Slot",
     "phonetic": "/slɒt/",
