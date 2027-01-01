@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765116466",
+    "front": "Trap",
+    "phonetic": "/træp/",
+    "partOfSpeech": "n., v.",
+    "translation": "陷阱，設陷阱捕捉",
+    "example": "The mouse ran straight into the trap.",
+    "exampleTranslation": "老鼠直接跑進了陷阱裡。",
+    "createdAt": 1798765116466
+  },
+  {
     "id": "card_1798765092532",
     "front": "Fabulous",
     "phonetic": "/ˈfæbjʊləs/",
