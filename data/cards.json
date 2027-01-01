@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765052826",
+    "front": "Cathode",
+    "phonetic": "/ˈkæθoʊd/",
+    "partOfSpeech": "n.",
+    "translation": "陰極",
+    "example": "Electrons flow from the cathode to the anode in the vacuum tube.",
+    "exampleTranslation": "電子在真空管中從陰極流向陽極。",
+    "createdAt": 1798765052826
+  },
+  {
     "id": "card_1798765043156",
     "front": "Anode",
     "phonetic": "/ˈæn.oʊd/",
