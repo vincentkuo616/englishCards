@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765384992",
+    "front": "Mash",
+    "phonetic": "/mæʃ/",
+    "partOfSpeech": "v., n.",
+    "translation": "搗碎，壓泥",
+    "example": "Please mash the potatoes with some butter and milk.",
+    "exampleTranslation": "請用一些奶油和牛奶把馬鈴薯搗成泥。",
+    "createdAt": 1798765384992
+  },
+  {
     "id": "card_1798765381207",
     "front": "Puree",
     "phonetic": "/pjʊˈreɪ/",
