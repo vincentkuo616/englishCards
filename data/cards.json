@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765997873",
+    "front": "Ajar",
+    "phonetic": "/əˈdʒɑːr/",
+    "partOfSpeech": "adj.",
+    "translation": "微開的",
+    "example": "She left the door ajar so she could hear the baby.",
+    "exampleTranslation": "她把門留着微開，好能聽到嬰兒的聲音。",
+    "createdAt": 1798765997873
+  },
+  {
     "id": "card_1798765979949",
     "front": "Nun",
     "phonetic": "/nʌn/",
