@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764960434",
+    "front": "Broad",
+    "phonetic": "/brɔːd/",
+    "partOfSpeech": "adj.",
+    "translation": "寬的、廣泛的",
+    "example": "The river is very broad at this point.",
+    "exampleTranslation": "這條河在這一點非常寬。",
+    "createdAt": 1798764960434
+  },
+  {
     "id": "card_1798764937389",
     "front": "Shred",
     "phonetic": "/ʃrɛd/",
