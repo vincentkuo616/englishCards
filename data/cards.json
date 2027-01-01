@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798766065419",
+    "front": "Tuna",
+    "phonetic": "/ˈtuː.nə/",
+    "partOfSpeech": "n.",
+    "translation": "鮪魚",
+    "example": "I had a tuna sandwich for lunch today.",
+    "exampleTranslation": "我今天午餐吃了一個鮪魚三明治。",
+    "createdAt": 1798766065419
+  },
+  {
     "id": "card_1798766047950",
     "front": "Burr",
     "phonetic": "/bɜːr/",
