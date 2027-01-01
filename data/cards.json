@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764546419",
+    "front": "Drift",
+    "phonetic": "/drɪft/",
+    "partOfSpeech": "n., v.",
+    "translation": "漂流，走勢，遊蕩",
+    "example": "Snow began to drift in the strong wind.",
+    "exampleTranslation": "在強風中，雪開始飄移堆積。",
+    "createdAt": 1798764546419
+  },
+  {
     "id": "card_1798764486630",
     "front": "Exclusive",
     "phonetic": "/ɪkˈskluːsɪv/",
