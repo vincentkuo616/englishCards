@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764927054",
+    "front": "Taut",
+    "phonetic": "/tɔːt/",
+    "partOfSpeech": "adj.",
+    "translation": "拉緊的，繃緊的",
+    "example": "Keep the rope taut so it doesn't drag in the water.",
+    "exampleTranslation": "把繩子拉緊，這樣它才不會拖在水裡。",
+    "createdAt": 1798764927054
+  },
+  {
     "id": "card_1798764918013",
     "front": "Tangled",
     "phonetic": "/ˈtæŋɡəld/",
