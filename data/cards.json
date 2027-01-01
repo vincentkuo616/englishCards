@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765846215",
+    "front": "Vain",
+    "phonetic": "/veɪn/",
+    "partOfSpeech": "adj.",
+    "translation": "自負的、徒勞的",
+    "example": "He is too vain to admit his own mistakes.",
+    "exampleTranslation": "他太自負了，不肯承認自己的錯誤。",
+    "createdAt": 1798765846215
+  },
+  {
     "id": "card_1798765813037",
     "front": "Domino",
     "phonetic": "/ˈdɒmɪnoʊ/",
