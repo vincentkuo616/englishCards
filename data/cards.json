@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765415817",
+    "front": "Dicta",
+    "phonetic": "/ˈdɪktə/",
+    "partOfSpeech": "n.",
+    "translation": "格言，名言",
+    "example": "He lived his life by the dicta of ancient philosophers.",
+    "exampleTranslation": "他依照古代哲學家的格言度過了一生。",
+    "createdAt": 1798765415817
+  },
+  {
     "id": "card_1798765395116",
     "front": "Kin",
     "phonetic": "/kɪn/",
