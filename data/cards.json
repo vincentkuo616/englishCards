@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798765929062",
+    "front": "Orb",
+    "phonetic": "/ɔːrb/",
+    "partOfSpeech": "n.",
+    "translation": "球體，天體",
+    "example": "The crystal orb glowed softly in the dark room.",
+    "exampleTranslation": "水晶球在黑暗的房間裡發出柔和的光芒。",
+    "createdAt": 1798765929062
+  },
+  {
     "id": "card_1798765857994",
     "front": "Yak",
     "phonetic": "/jæk/",
