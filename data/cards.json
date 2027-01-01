@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798766085383",
+    "front": "Thigh",
+    "phonetic": "/θaɪ/",
+    "partOfSpeech": "n.",
+    "translation": "大腿",
+    "example": "She injured her thigh during the soccer match.",
+    "exampleTranslation": "她在足球比賽中傷到了大腿。",
+    "createdAt": 1798766085383
+  },
+  {
     "id": "card_1798766079796",
     "front": "Femur",
     "phonetic": "/ˈfiː.mɚ/",
