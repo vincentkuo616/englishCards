@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798766025658",
+    "front": "Overt",
+    "phonetic": "/oʊˈvɜːrt/",
+    "partOfSpeech": "adj.",
+    "translation": "明顯的，公然的",
+    "example": "He showed overt signs of fatigue during the meeting.",
+    "exampleTranslation": "他在會議期間表現出明顯的疲勞跡象。",
+    "createdAt": 1798766025658
+  },
+  {
     "id": "card_1798765997873",
     "front": "Ajar",
     "phonetic": "/əˈdʒɑːr/",
