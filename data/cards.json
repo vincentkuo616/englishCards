@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764831712",
+    "front": "Sear",
+    "phonetic": "/sɪər/",
+    "partOfSpeech": "v.",
+    "translation": "燒焦，灼傷",
+    "example": "He used a hot iron to sear the meat.",
+    "exampleTranslation": "他用熱鐵板來把肉表面煎焦。",
+    "createdAt": 1798764831712
+  },
+  {
     "id": "card_1798764814506",
     "front": "Wellness",
     "phonetic": "/ˈwɛlnɪs/",
