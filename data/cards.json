@@ -1,5 +1,15 @@
 [
   {
+    "id": "card_1798764895509",
+    "front": "Vie",
+    "phonetic": "/vaɪ/",
+    "partOfSpeech": "v.",
+    "translation": "競爭，爭奪",
+    "example": "The two candidates vie for the support of voters.",
+    "exampleTranslation": "這兩位候選人爭取選民的支持。",
+    "createdAt": 1798764895509
+  },
+  {
     "id": "card_1798764870112",
     "front": "Tribute",
     "phonetic": "/ˈtrɪbjuːt/",
